@@ -1,0 +1,52 @@
+@HostAddress = http://localhost:5080
+
+### Get all users
+GET {{HostAddress}}/api/users
+Accept: application/json
+
+### Get active users
+GET {{HostAddress}}/api/users/active
+Accept: application/json
+
+### Get user by User_Id
+GET {{HostAddress}}/api/users/1
+Accept: application/json
+
+### Create a new user
+POST {{HostAddress}}/api/users
+Content-Type: application/json
+
+{
+  "user_name": "john.doe",
+  "email_id": "john.doe@example.com",
+  "firstname": "John",
+  "lastname": "Doe",
+  "is_active": true,
+  "created_by": "admin",
+  "is_business_owner": false,
+  "is_business_approver": true,
+  "is_admin": false,
+  "is_guest_user": false,
+  "designation": "Engineering Manager"
+}
+
+### Update an existing user
+PUT {{HostAddress}}/api/users/1
+Content-Type: application/json
+
+{
+  "user_name": "john.doe",
+  "email_id": "john.doe@example.com",
+  "firstname": "John",
+  "lastname": "Doe",
+  "is_active": true,
+  "updated_by": "admin",
+  "is_business_owner": true,
+  "is_business_approver": true,
+  "is_admin": false,
+  "is_guest_user": false,
+  "designation": "Director of Engineering"
+}
+
+### Delete a user
+DELETE {{HostAddress}}/api/users/1

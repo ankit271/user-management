@@ -1,0 +1,206 @@
+2026-12-02 14:17:06.589 +05:30 [DBG] (Microsoft.Extensions.Hosting.Internal.Host) Hosting starting
+2026-12-02 14:17:06.639 +05:30 [INF] (Microsoft.Hosting.Lifetime) Application started. Press Ctrl+C to shut down.
+2026-12-02 14:17:06.641 +05:30 [INF] (Microsoft.Hosting.Lifetime) Hosting environment: Development
+2026-12-02 14:17:06.641 +05:30 [INF] (Microsoft.Hosting.Lifetime) Content root path: C:\Users\ankit\.gemini\antigravity\scratch\UserManagementApi
+2026-12-02 14:17:06.642 +05:30 [DBG] (Microsoft.Extensions.Hosting.Internal.Host) Hosting started
+2026-12-02 14:17:06.715 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request starting HTTP/1.1 POST http://localhost/api/users - application/json; charset=utf-8 235
+2026-12-02 14:17:06.780 +05:30 [INF] (Microsoft.AspNetCore.Routing.EndpointMiddleware) Executing endpoint 'HTTP: POST /api/users/ => CreateUser'
+2026-12-02 14:17:06.793 +05:30 [WRN] (UserManagementApi.Filters.ValidationFilter) Validation failed for CreateUserRequest on POST /api/users: ["{ PropertyName = EmailId, ErrorMessage = email_id must be a valid email address. }","{ PropertyName = FirstName, ErrorMessage = firstname is required. }","{ PropertyName = role, ErrorMessage = User must select at least one role (is_business_owner, is_business_approver, is_admin, or is_guest_user). }"]
+2026-12-02 14:17:06.798 +05:30 [INF] (Microsoft.AspNetCore.Http.HttpResults.ValidationProblem) Setting HTTP status code 400.
+2026-12-02 14:17:06.815 +05:30 [INF] (Microsoft.AspNetCore.Routing.EndpointMiddleware) Executed endpoint 'HTTP: POST /api/users/ => CreateUser'
+2026-12-02 14:17:06.817 +05:30 [INF] (Serilog.AspNetCore.RequestLoggingMiddleware) HTTP POST /api/users responded 400 in 37.9149 ms
+2026-12-02 14:17:06.819 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request finished HTTP/1.1 POST http://localhost/api/users - 400 null application/problem+json 105.7373ms
+2026-12-02 14:17:06.831 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request starting HTTP/1.1 POST http://localhost/api/users - application/json; charset=utf-8 245
+2026-12-02 14:17:06.832 +05:30 [INF] (Microsoft.AspNetCore.Routing.EndpointMiddleware) Executing endpoint 'HTTP: POST /api/users/ => CreateUser'
+2026-12-02 14:17:06.836 +05:30 [INF] (Microsoft.AspNetCore.Http.Result.CreatedResult) Setting HTTP status code 201.
+2026-12-02 14:17:06.842 +05:30 [INF] (Microsoft.AspNetCore.Http.Result.CreatedResult) Writing value of type 'UserResponse' as Json.
+2026-12-02 14:17:06.845 +05:30 [INF] (Microsoft.AspNetCore.Routing.EndpointMiddleware) Executed endpoint 'HTTP: POST /api/users/ => CreateUser'
+2026-12-02 14:17:06.845 +05:30 [INF] (Serilog.AspNetCore.RequestLoggingMiddleware) HTTP POST /api/users responded 201 in 13.1399 ms
+2026-12-02 14:17:06.845 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request finished HTTP/1.1 POST http://localhost/api/users - 201 null application/json; charset=utf-8 14.6378ms
+2026-12-02 14:17:06.846 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request starting HTTP/1.1 POST http://localhost/api/users - application/json; charset=utf-8 246
+2026-12-02 14:17:06.846 +05:30 [INF] (Microsoft.AspNetCore.Routing.EndpointMiddleware) Executing endpoint 'HTTP: POST /api/users/ => CreateUser'
+2026-12-02 14:17:06.847 +05:30 [INF] (Microsoft.AspNetCore.Http.Result.CreatedResult) Setting HTTP status code 201.
+2026-12-02 14:17:06.848 +05:30 [INF] (Microsoft.AspNetCore.Http.Result.CreatedResult) Writing value of type 'UserResponse' as Json.
+2026-12-02 14:17:06.848 +05:30 [INF] (Microsoft.AspNetCore.Routing.EndpointMiddleware) Executed endpoint 'HTTP: POST /api/users/ => CreateUser'
+2026-12-02 14:17:06.848 +05:30 [INF] (Serilog.AspNetCore.RequestLoggingMiddleware) HTTP POST /api/users responded 201 in 1.6857 ms
+2026-12-02 14:17:06.848 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request finished HTTP/1.1 POST http://localhost/api/users - 201 null application/json; charset=utf-8 1.8514ms
+2026-12-02 14:17:06.853 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request starting HTTP/1.1 POST http://localhost/api/users - application/json; charset=utf-8 244
+2026-12-02 14:17:06.853 +05:30 [INF] (Microsoft.AspNetCore.Routing.EndpointMiddleware) Executing endpoint 'HTTP: POST /api/users/ => CreateUser'
+2026-12-02 14:17:06.854 +05:30 [INF] (Microsoft.AspNetCore.Http.Result.ConflictObjectResult) Setting HTTP status code 409.
+2026-12-02 14:17:06.854 +05:30 [INF] (Microsoft.AspNetCore.Http.Result.ConflictObjectResult) Writing value of type 'ProblemDetails' as Json.
+2026-12-02 14:17:06.854 +05:30 [INF] (Microsoft.AspNetCore.Routing.EndpointMiddleware) Executed endpoint 'HTTP: POST /api/users/ => CreateUser'
+2026-12-02 14:17:06.854 +05:30 [INF] (Serilog.AspNetCore.RequestLoggingMiddleware) HTTP POST /api/users responded 409 in 1.3138 ms
+2026-12-02 14:17:06.854 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request finished HTTP/1.1 POST http://localhost/api/users - 409 null application/json; charset=utf-8 1.5536ms
+2026-12-02 14:17:06.856 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request starting HTTP/1.1 PUT http://localhost/api/users/2 - application/json; charset=utf-8 246
+2026-12-02 14:17:06.857 +05:30 [INF] (Microsoft.AspNetCore.Routing.EndpointMiddleware) Executing endpoint 'HTTP: PUT /api/users/{id:int} => UpdateUser'
+2026-12-02 14:17:06.860 +05:30 [INF] (Microsoft.AspNetCore.Http.Result.ConflictObjectResult) Setting HTTP status code 409.
+2026-12-02 14:17:06.861 +05:30 [INF] (Microsoft.AspNetCore.Http.Result.ConflictObjectResult) Writing value of type 'ProblemDetails' as Json.
+2026-12-02 14:17:06.861 +05:30 [INF] (Microsoft.AspNetCore.Routing.EndpointMiddleware) Executed endpoint 'HTTP: PUT /api/users/{id:int} => UpdateUser'
+2026-12-02 14:17:06.861 +05:30 [INF] (Serilog.AspNetCore.RequestLoggingMiddleware) HTTP PUT /api/users/2 responded 409 in 4.1464 ms
+2026-12-02 14:17:06.861 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request finished HTTP/1.1 PUT http://localhost/api/users/2 - 409 null application/json; charset=utf-8 5.059ms
+2026-12-02 14:17:06.863 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request starting HTTP/1.1 POST http://localhost/api/users - application/json; charset=utf-8 257
+2026-12-02 14:17:06.863 +05:30 [INF] (Microsoft.AspNetCore.Routing.EndpointMiddleware) Executing endpoint 'HTTP: POST /api/users/ => CreateUser'
+2026-12-02 14:17:06.864 +05:30 [INF] (Microsoft.AspNetCore.Http.Result.CreatedResult) Setting HTTP status code 201.
+2026-12-02 14:17:06.864 +05:30 [INF] (Microsoft.AspNetCore.Http.Result.CreatedResult) Writing value of type 'UserResponse' as Json.
+2026-12-02 14:17:06.864 +05:30 [INF] (Microsoft.AspNetCore.Routing.EndpointMiddleware) Executed endpoint 'HTTP: POST /api/users/ => CreateUser'
+2026-12-02 14:17:06.864 +05:30 [INF] (Serilog.AspNetCore.RequestLoggingMiddleware) HTTP POST /api/users responded 201 in 0.6349 ms
+2026-12-02 14:17:06.864 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request finished HTTP/1.1 POST http://localhost/api/users - 201 null application/json; charset=utf-8 0.8307ms
+2026-12-02 14:17:06.870 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request starting HTTP/1.1 POST http://localhost/api/users - application/json; charset=utf-8 239
+2026-12-02 14:17:06.870 +05:30 [INF] (Microsoft.AspNetCore.Routing.EndpointMiddleware) Executing endpoint 'HTTP: POST /api/users/ => CreateUser'
+2026-12-02 14:17:06.870 +05:30 [INF] (Microsoft.AspNetCore.Http.Result.CreatedResult) Setting HTTP status code 201.
+2026-12-02 14:17:06.870 +05:30 [INF] (Microsoft.AspNetCore.Http.Result.CreatedResult) Writing value of type 'UserResponse' as Json.
+2026-12-02 14:17:06.870 +05:30 [INF] (Microsoft.AspNetCore.Routing.EndpointMiddleware) Executed endpoint 'HTTP: POST /api/users/ => CreateUser'
+2026-12-02 14:17:06.870 +05:30 [INF] (Serilog.AspNetCore.RequestLoggingMiddleware) HTTP POST /api/users responded 201 in 0.4855 ms
+2026-12-02 14:17:06.870 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request finished HTTP/1.1 POST http://localhost/api/users - 201 null application/json; charset=utf-8 0.654ms
+2026-12-02 14:17:06.874 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request starting HTTP/1.1 GET http://localhost/api/users - null null
+2026-12-02 14:17:06.874 +05:30 [INF] (Microsoft.AspNetCore.Routing.EndpointMiddleware) Executing endpoint 'HTTP: GET /api/users/ => GetAllUsers'
+2026-12-02 14:17:06.876 +05:30 [INF] (UserEndpoints) Retrieved 2 users
+2026-12-02 14:17:06.876 +05:30 [INF] (Microsoft.AspNetCore.Http.Result.OkObjectResult) Setting HTTP status code 200.
+2026-12-02 14:17:06.876 +05:30 [INF] (Microsoft.AspNetCore.Http.Result.OkObjectResult) Writing value of type 'List`1' as Json.
+2026-12-02 14:17:06.877 +05:30 [INF] (Microsoft.AspNetCore.Routing.EndpointMiddleware) Executed endpoint 'HTTP: GET /api/users/ => GetAllUsers'
+2026-12-02 14:17:06.877 +05:30 [INF] (Serilog.AspNetCore.RequestLoggingMiddleware) HTTP GET /api/users responded 200 in 2.9417 ms
+2026-12-02 14:17:06.877 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request finished HTTP/1.1 GET http://localhost/api/users - 200 null application/json; charset=utf-8 3.1691ms
+2026-12-02 14:17:06.880 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request starting HTTP/1.1 GET http://localhost/api/users/active - null null
+2026-12-02 14:17:06.880 +05:30 [INF] (Microsoft.AspNetCore.Routing.EndpointMiddleware) Executing endpoint 'HTTP: GET /api/users/active => GetActiveUsers'
+2026-12-02 14:17:06.881 +05:30 [INF] (UserEndpoints) Retrieved 1 active users
+2026-12-02 14:17:06.881 +05:30 [INF] (Microsoft.AspNetCore.Http.Result.OkObjectResult) Setting HTTP status code 200.
+2026-12-02 14:17:06.881 +05:30 [INF] (Microsoft.AspNetCore.Http.Result.OkObjectResult) Writing value of type 'List`1' as Json.
+2026-12-02 14:17:06.882 +05:30 [INF] (Microsoft.AspNetCore.Routing.EndpointMiddleware) Executed endpoint 'HTTP: GET /api/users/active => GetActiveUsers'
+2026-12-02 14:17:06.882 +05:30 [INF] (Serilog.AspNetCore.RequestLoggingMiddleware) HTTP GET /api/users/active responded 200 in 1.1326 ms
+2026-12-02 14:17:06.882 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request finished HTTP/1.1 GET http://localhost/api/users/active - 200 null application/json; charset=utf-8 1.2728ms
+2026-12-02 14:17:06.882 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request starting HTTP/1.1 GET http://localhost/api/users/1 - null null
+2026-12-02 14:17:06.883 +05:30 [INF] (Microsoft.AspNetCore.Routing.EndpointMiddleware) Executing endpoint 'HTTP: GET /api/users/{id:int} => GetUserById'
+2026-12-02 14:17:06.883 +05:30 [INF] (Microsoft.AspNetCore.Http.Result.OkObjectResult) Setting HTTP status code 200.
+2026-12-02 14:17:06.883 +05:30 [INF] (Microsoft.AspNetCore.Http.Result.OkObjectResult) Writing value of type 'UserResponse' as Json.
+2026-12-02 14:17:06.883 +05:30 [INF] (Microsoft.AspNetCore.Routing.EndpointMiddleware) Executed endpoint 'HTTP: GET /api/users/{id:int} => GetUserById'
+2026-12-02 14:17:06.883 +05:30 [INF] (Serilog.AspNetCore.RequestLoggingMiddleware) HTTP GET /api/users/1 responded 200 in 0.8271 ms
+2026-12-02 14:17:06.883 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request finished HTTP/1.1 GET http://localhost/api/users/1 - 200 null application/json; charset=utf-8 0.9874ms
+2026-12-02 14:17:06.884 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request starting HTTP/1.1 PUT http://localhost/api/users/1 - application/json; charset=utf-8 276
+2026-12-02 14:17:06.884 +05:30 [INF] (Microsoft.AspNetCore.Routing.EndpointMiddleware) Executing endpoint 'HTTP: PUT /api/users/{id:int} => UpdateUser'
+2026-12-02 14:17:06.884 +05:30 [INF] (Microsoft.AspNetCore.Http.Result.OkObjectResult) Setting HTTP status code 200.
+2026-12-02 14:17:06.884 +05:30 [INF] (Microsoft.AspNetCore.Http.Result.OkObjectResult) Writing value of type 'UserResponse' as Json.
+2026-12-02 14:17:06.885 +05:30 [INF] (Microsoft.AspNetCore.Routing.EndpointMiddleware) Executed endpoint 'HTTP: PUT /api/users/{id:int} => UpdateUser'
+2026-12-02 14:17:06.885 +05:30 [INF] (Serilog.AspNetCore.RequestLoggingMiddleware) HTTP PUT /api/users/1 responded 200 in 1.1333 ms
+2026-12-02 14:17:06.885 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request finished HTTP/1.1 PUT http://localhost/api/users/1 - 200 null application/json; charset=utf-8 1.2892ms
+2026-12-02 14:17:06.885 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request starting HTTP/1.1 DELETE http://localhost/api/users/1 - null null
+2026-12-02 14:17:06.885 +05:30 [INF] (Microsoft.AspNetCore.Routing.EndpointMiddleware) Executing endpoint 'HTTP: DELETE /api/users/{id:int} => DeleteUser'
+2026-12-02 14:17:06.886 +05:30 [INF] (Microsoft.AspNetCore.Http.Result.NoContentResult) Setting HTTP status code 204.
+2026-12-02 14:17:06.886 +05:30 [INF] (Microsoft.AspNetCore.Routing.EndpointMiddleware) Executed endpoint 'HTTP: DELETE /api/users/{id:int} => DeleteUser'
+2026-12-02 14:17:06.887 +05:30 [INF] (Serilog.AspNetCore.RequestLoggingMiddleware) HTTP DELETE /api/users/1 responded 204 in 1.1237 ms
+2026-12-02 14:17:06.887 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request finished HTTP/1.1 DELETE http://localhost/api/users/1 - 204 null null 1.251ms
+2026-12-02 14:17:06.887 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request starting HTTP/1.1 GET http://localhost/api/users/1 - null null
+2026-12-02 14:17:06.887 +05:30 [INF] (Microsoft.AspNetCore.Routing.EndpointMiddleware) Executing endpoint 'HTTP: GET /api/users/{id:int} => GetUserById'
+2026-12-02 14:17:06.887 +05:30 [INF] (UserEndpoints) User 1 not found
+2026-12-02 14:17:06.887 +05:30 [INF] (Microsoft.AspNetCore.Http.Result.NotFoundObjectResult) Setting HTTP status code 404.
+2026-12-02 14:17:06.887 +05:30 [INF] (Microsoft.AspNetCore.Http.Result.NotFoundObjectResult) Writing value of type 'ProblemDetails' as Json.
+2026-12-02 14:17:06.887 +05:30 [INF] (Microsoft.AspNetCore.Routing.EndpointMiddleware) Executed endpoint 'HTTP: GET /api/users/{id:int} => GetUserById'
+2026-12-02 14:17:06.887 +05:30 [INF] (Serilog.AspNetCore.RequestLoggingMiddleware) HTTP GET /api/users/1 responded 404 in 0.4885 ms
+2026-12-02 14:17:06.887 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request finished HTTP/1.1 GET http://localhost/api/users/1 - 404 null application/json; charset=utf-8 0.6034ms
+2026-12-02 14:17:06.890 +05:30 [DBG] (Microsoft.Extensions.Hosting.Internal.Host) Hosting stopping
+2026-12-02 14:17:06.890 +05:30 [INF] (Microsoft.Hosting.Lifetime) Application is shutting down...
+2026-12-02 14:17:06.891 +05:30 [DBG] (Microsoft.Extensions.Hosting.Internal.Host) Hosting stopping
+2026-12-02 14:17:06.891 +05:30 [DBG] (Microsoft.Extensions.Hosting.Internal.Host) Hosting stopped
+2026-12-02 14:17:06.892 +05:30 [DBG] (Microsoft.Extensions.Hosting.Internal.Host) Hosting stopped
+2026-12-02 14:31:26.177 +05:30 [DBG] (Microsoft.Extensions.Hosting.Internal.Host) Hosting starting
+2026-12-02 14:31:26.229 +05:30 [INF] (Microsoft.Hosting.Lifetime) Application started. Press Ctrl+C to shut down.
+2026-12-02 14:31:26.229 +05:30 [INF] (Microsoft.Hosting.Lifetime) Hosting environment: Development
+2026-12-02 14:31:26.230 +05:30 [INF] (Microsoft.Hosting.Lifetime) Content root path: C:\Users\ankit\.gemini\antigravity\scratch\UserManagementApi
+2026-12-02 14:31:26.230 +05:30 [DBG] (Microsoft.Extensions.Hosting.Internal.Host) Hosting started
+2026-12-02 14:31:26.300 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request starting HTTP/1.1 POST http://localhost/api/users - application/json; charset=utf-8 235
+2026-12-02 14:31:26.365 +05:30 [INF] (Microsoft.AspNetCore.Routing.EndpointMiddleware) Executing endpoint 'HTTP: POST /api/users/ => CreateUser'
+2026-12-02 14:31:26.381 +05:30 [WRN] (UserManagementApi.Filters.ValidationFilter) Validation failed for CreateUserRequest on POST /api/users: ["{ PropertyName = EmailId, ErrorMessage = email_id must be a valid email address. }","{ PropertyName = FirstName, ErrorMessage = firstname is required. }","{ PropertyName = role, ErrorMessage = User must select at least one role (is_business_owner, is_business_approver, is_admin, or is_guest_user). }"]
+2026-12-02 14:31:26.390 +05:30 [INF] (Microsoft.AspNetCore.Http.HttpResults.ValidationProblem) Setting HTTP status code 400.
+2026-12-02 14:31:26.425 +05:30 [INF] (Microsoft.AspNetCore.Routing.EndpointMiddleware) Executed endpoint 'HTTP: POST /api/users/ => CreateUser'
+2026-12-02 14:31:26.428 +05:30 [INF] (Serilog.AspNetCore.RequestLoggingMiddleware) HTTP POST /api/users responded 400 in 63.9116 ms
+2026-12-02 14:31:26.431 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request finished HTTP/1.1 POST http://localhost/api/users - 400 null application/problem+json 132.1352ms
+2026-12-02 14:31:26.449 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request starting HTTP/1.1 POST http://localhost/api/users - application/json; charset=utf-8 245
+2026-12-02 14:31:26.450 +05:30 [INF] (Microsoft.AspNetCore.Routing.EndpointMiddleware) Executing endpoint 'HTTP: POST /api/users/ => CreateUser'
+2026-12-02 14:31:26.458 +05:30 [INF] (Microsoft.AspNetCore.Http.Result.CreatedResult) Setting HTTP status code 201.
+2026-12-02 14:31:26.467 +05:30 [INF] (Microsoft.AspNetCore.Http.Result.CreatedResult) Writing value of type 'UserResponse' as Json.
+2026-12-02 14:31:26.472 +05:30 [INF] (Microsoft.AspNetCore.Routing.EndpointMiddleware) Executed endpoint 'HTTP: POST /api/users/ => CreateUser'
+2026-12-02 14:31:26.472 +05:30 [INF] (Serilog.AspNetCore.RequestLoggingMiddleware) HTTP POST /api/users responded 201 in 22.0566 ms
+2026-12-02 14:31:26.473 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request finished HTTP/1.1 POST http://localhost/api/users - 201 null application/json; charset=utf-8 24.4652ms
+2026-12-02 14:31:26.474 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request starting HTTP/1.1 POST http://localhost/api/users - application/json; charset=utf-8 246
+2026-12-02 14:31:26.474 +05:30 [INF] (Microsoft.AspNetCore.Routing.EndpointMiddleware) Executing endpoint 'HTTP: POST /api/users/ => CreateUser'
+2026-12-02 14:31:26.476 +05:30 [INF] (Microsoft.AspNetCore.Http.Result.CreatedResult) Setting HTTP status code 201.
+2026-12-02 14:31:26.476 +05:30 [INF] (Microsoft.AspNetCore.Http.Result.CreatedResult) Writing value of type 'UserResponse' as Json.
+2026-12-02 14:31:26.477 +05:30 [INF] (Microsoft.AspNetCore.Routing.EndpointMiddleware) Executed endpoint 'HTTP: POST /api/users/ => CreateUser'
+2026-12-02 14:31:26.477 +05:30 [INF] (Serilog.AspNetCore.RequestLoggingMiddleware) HTTP POST /api/users responded 201 in 2.9380 ms
+2026-12-02 14:31:26.477 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request finished HTTP/1.1 POST http://localhost/api/users - 201 null application/json; charset=utf-8 3.2018ms
+2026-12-02 14:31:26.483 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request starting HTTP/1.1 POST http://localhost/api/users - application/json; charset=utf-8 244
+2026-12-02 14:31:26.484 +05:30 [INF] (Microsoft.AspNetCore.Routing.EndpointMiddleware) Executing endpoint 'HTTP: POST /api/users/ => CreateUser'
+2026-12-02 14:31:26.485 +05:30 [INF] (Microsoft.AspNetCore.Http.Result.ConflictObjectResult) Setting HTTP status code 409.
+2026-12-02 14:31:26.485 +05:30 [INF] (Microsoft.AspNetCore.Http.Result.ConflictObjectResult) Writing value of type 'ProblemDetails' as Json.
+2026-12-02 14:31:26.485 +05:30 [INF] (Microsoft.AspNetCore.Routing.EndpointMiddleware) Executed endpoint 'HTTP: POST /api/users/ => CreateUser'
+2026-12-02 14:31:26.486 +05:30 [INF] (Serilog.AspNetCore.RequestLoggingMiddleware) HTTP POST /api/users responded 409 in 1.8703 ms
+2026-12-02 14:31:26.486 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request finished HTTP/1.1 POST http://localhost/api/users - 409 null application/json; charset=utf-8 2.17ms
+2026-12-02 14:31:26.487 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request starting HTTP/1.1 PUT http://localhost/api/users/2 - application/json; charset=utf-8 246
+2026-12-02 14:31:26.488 +05:30 [INF] (Microsoft.AspNetCore.Routing.EndpointMiddleware) Executing endpoint 'HTTP: PUT /api/users/{id:int} => UpdateUser'
+2026-12-02 14:31:26.493 +05:30 [INF] (Microsoft.AspNetCore.Http.Result.ConflictObjectResult) Setting HTTP status code 409.
+2026-12-02 14:31:26.493 +05:30 [INF] (Microsoft.AspNetCore.Http.Result.ConflictObjectResult) Writing value of type 'ProblemDetails' as Json.
+2026-12-02 14:31:26.493 +05:30 [INF] (Microsoft.AspNetCore.Routing.EndpointMiddleware) Executed endpoint 'HTTP: PUT /api/users/{id:int} => UpdateUser'
+2026-12-02 14:31:26.493 +05:30 [INF] (Serilog.AspNetCore.RequestLoggingMiddleware) HTTP PUT /api/users/2 responded 409 in 5.6178 ms
+2026-12-02 14:31:26.493 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request finished HTTP/1.1 PUT http://localhost/api/users/2 - 409 null application/json; charset=utf-8 6.3794ms
+2026-12-02 14:31:26.497 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request starting HTTP/1.1 POST http://localhost/api/users - application/json; charset=utf-8 257
+2026-12-02 14:31:26.497 +05:30 [INF] (Microsoft.AspNetCore.Routing.EndpointMiddleware) Executing endpoint 'HTTP: POST /api/users/ => CreateUser'
+2026-12-02 14:31:26.497 +05:30 [INF] (Microsoft.AspNetCore.Http.Result.CreatedResult) Setting HTTP status code 201.
+2026-12-02 14:31:26.497 +05:30 [INF] (Microsoft.AspNetCore.Http.Result.CreatedResult) Writing value of type 'UserResponse' as Json.
+2026-12-02 14:31:26.498 +05:30 [INF] (Microsoft.AspNetCore.Routing.EndpointMiddleware) Executed endpoint 'HTTP: POST /api/users/ => CreateUser'
+2026-12-02 14:31:26.498 +05:30 [INF] (Serilog.AspNetCore.RequestLoggingMiddleware) HTTP POST /api/users responded 201 in 0.8196 ms
+2026-12-02 14:31:26.498 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request finished HTTP/1.1 POST http://localhost/api/users - 201 null application/json; charset=utf-8 1.1141ms
+2026-12-02 14:31:26.503 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request starting HTTP/1.1 POST http://localhost/api/users - application/json; charset=utf-8 239
+2026-12-02 14:31:26.503 +05:30 [INF] (Microsoft.AspNetCore.Routing.EndpointMiddleware) Executing endpoint 'HTTP: POST /api/users/ => CreateUser'
+2026-12-02 14:31:26.503 +05:30 [INF] (Microsoft.AspNetCore.Http.Result.CreatedResult) Setting HTTP status code 201.
+2026-12-02 14:31:26.503 +05:30 [INF] (Microsoft.AspNetCore.Http.Result.CreatedResult) Writing value of type 'UserResponse' as Json.
+2026-12-02 14:31:26.503 +05:30 [INF] (Microsoft.AspNetCore.Routing.EndpointMiddleware) Executed endpoint 'HTTP: POST /api/users/ => CreateUser'
+2026-12-02 14:31:26.503 +05:30 [INF] (Serilog.AspNetCore.RequestLoggingMiddleware) HTTP POST /api/users responded 201 in 0.6824 ms
+2026-12-02 14:31:26.504 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request finished HTTP/1.1 POST http://localhost/api/users - 201 null application/json; charset=utf-8 1.1702ms
+2026-12-02 14:31:26.504 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request starting HTTP/1.1 GET http://localhost/api/users - null null
+2026-12-02 14:31:26.504 +05:30 [INF] (Microsoft.AspNetCore.Routing.EndpointMiddleware) Executing endpoint 'HTTP: GET /api/users/ => GetAllUsers'
+2026-12-02 14:31:26.506 +05:30 [INF] (UserEndpoints) Retrieved 2 users
+2026-12-02 14:31:26.506 +05:30 [INF] (Microsoft.AspNetCore.Http.Result.OkObjectResult) Setting HTTP status code 200.
+2026-12-02 14:31:26.507 +05:30 [INF] (Microsoft.AspNetCore.Http.Result.OkObjectResult) Writing value of type 'List`1' as Json.
+2026-12-02 14:31:26.509 +05:30 [INF] (Microsoft.AspNetCore.Routing.EndpointMiddleware) Executed endpoint 'HTTP: GET /api/users/ => GetAllUsers'
+2026-12-02 14:31:26.509 +05:30 [INF] (Serilog.AspNetCore.RequestLoggingMiddleware) HTTP GET /api/users responded 200 in 4.5152 ms
+2026-12-02 14:31:26.509 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request finished HTTP/1.1 GET http://localhost/api/users - 200 null application/json; charset=utf-8 4.7073ms
+2026-12-02 14:31:26.510 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request starting HTTP/1.1 GET http://localhost/api/users/active - null null
+2026-12-02 14:31:26.511 +05:30 [INF] (Microsoft.AspNetCore.Routing.EndpointMiddleware) Executing endpoint 'HTTP: GET /api/users/active => GetActiveUsers'
+2026-12-02 14:31:26.512 +05:30 [INF] (UserEndpoints) Retrieved 1 active users
+2026-12-02 14:31:26.512 +05:30 [INF] (Microsoft.AspNetCore.Http.Result.OkObjectResult) Setting HTTP status code 200.
+2026-12-02 14:31:26.512 +05:30 [INF] (Microsoft.AspNetCore.Http.Result.OkObjectResult) Writing value of type 'List`1' as Json.
+2026-12-02 14:31:26.512 +05:30 [INF] (Microsoft.AspNetCore.Routing.EndpointMiddleware) Executed endpoint 'HTTP: GET /api/users/active => GetActiveUsers'
+2026-12-02 14:31:26.512 +05:30 [INF] (Serilog.AspNetCore.RequestLoggingMiddleware) HTTP GET /api/users/active responded 200 in 1.4769 ms
+2026-12-02 14:31:26.512 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request finished HTTP/1.1 GET http://localhost/api/users/active - 200 null application/json; charset=utf-8 1.7033ms
+2026-12-02 14:31:26.513 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request starting HTTP/1.1 GET http://localhost/api/users/1 - null null
+2026-12-02 14:31:26.513 +05:30 [INF] (Microsoft.AspNetCore.Routing.EndpointMiddleware) Executing endpoint 'HTTP: GET /api/users/{id:int} => GetUserById'
+2026-12-02 14:31:26.514 +05:30 [INF] (Microsoft.AspNetCore.Http.Result.OkObjectResult) Setting HTTP status code 200.
+2026-12-02 14:31:26.514 +05:30 [INF] (Microsoft.AspNetCore.Http.Result.OkObjectResult) Writing value of type 'UserResponse' as Json.
+2026-12-02 14:31:26.514 +05:30 [INF] (Microsoft.AspNetCore.Routing.EndpointMiddleware) Executed endpoint 'HTTP: GET /api/users/{id:int} => GetUserById'
+2026-12-02 14:31:26.514 +05:30 [INF] (Serilog.AspNetCore.RequestLoggingMiddleware) HTTP GET /api/users/1 responded 200 in 1.0389 ms
+2026-12-02 14:31:26.514 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request finished HTTP/1.1 GET http://localhost/api/users/1 - 200 null application/json; charset=utf-8 1.2673ms
+2026-12-02 14:31:26.515 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request starting HTTP/1.1 PUT http://localhost/api/users/1 - application/json; charset=utf-8 276
+2026-12-02 14:31:26.515 +05:30 [INF] (Microsoft.AspNetCore.Routing.EndpointMiddleware) Executing endpoint 'HTTP: PUT /api/users/{id:int} => UpdateUser'
+2026-12-02 14:31:26.515 +05:30 [INF] (Microsoft.AspNetCore.Http.Result.OkObjectResult) Setting HTTP status code 200.
+2026-12-02 14:31:26.515 +05:30 [INF] (Microsoft.AspNetCore.Http.Result.OkObjectResult) Writing value of type 'UserResponse' as Json.
+2026-12-02 14:31:26.516 +05:30 [INF] (Microsoft.AspNetCore.Routing.EndpointMiddleware) Executed endpoint 'HTTP: PUT /api/users/{id:int} => UpdateUser'
+2026-12-02 14:31:26.516 +05:30 [INF] (Serilog.AspNetCore.RequestLoggingMiddleware) HTTP PUT /api/users/1 responded 200 in 1.2012 ms
+2026-12-02 14:31:26.516 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request finished HTTP/1.1 PUT http://localhost/api/users/1 - 200 null application/json; charset=utf-8 1.3612ms
+2026-12-02 14:31:26.520 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request starting HTTP/1.1 DELETE http://localhost/api/users/1 - null null
+2026-12-02 14:31:26.520 +05:30 [INF] (Microsoft.AspNetCore.Routing.EndpointMiddleware) Executing endpoint 'HTTP: DELETE /api/users/{id:int} => DeleteUser'
+2026-12-02 14:31:26.522 +05:30 [INF] (Microsoft.AspNetCore.Http.Result.NoContentResult) Setting HTTP status code 204.
+2026-12-02 14:31:26.522 +05:30 [INF] (Microsoft.AspNetCore.Routing.EndpointMiddleware) Executed endpoint 'HTTP: DELETE /api/users/{id:int} => DeleteUser'
+2026-12-02 14:31:26.523 +05:30 [INF] (Serilog.AspNetCore.RequestLoggingMiddleware) HTTP DELETE /api/users/1 responded 204 in 2.1463 ms
+2026-12-02 14:31:26.523 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request finished HTTP/1.1 DELETE http://localhost/api/users/1 - 204 null null 2.4674ms
+2026-12-02 14:31:26.523 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request starting HTTP/1.1 GET http://localhost/api/users/1 - null null
+2026-12-02 14:31:26.523 +05:30 [INF] (Microsoft.AspNetCore.Routing.EndpointMiddleware) Executing endpoint 'HTTP: GET /api/users/{id:int} => GetUserById'
+2026-12-02 14:31:26.523 +05:30 [INF] (UserEndpoints) User 1 not found
+2026-12-02 14:31:26.524 +05:30 [INF] (Microsoft.AspNetCore.Http.Result.NotFoundObjectResult) Setting HTTP status code 404.
+2026-12-02 14:31:26.524 +05:30 [INF] (Microsoft.AspNetCore.Http.Result.NotFoundObjectResult) Writing value of type 'ProblemDetails' as Json.
+2026-12-02 14:31:26.524 +05:30 [INF] (Microsoft.AspNetCore.Routing.EndpointMiddleware) Executed endpoint 'HTTP: GET /api/users/{id:int} => GetUserById'
+2026-12-02 14:31:26.524 +05:30 [INF] (Serilog.AspNetCore.RequestLoggingMiddleware) HTTP GET /api/users/1 responded 404 in 0.8674 ms
+2026-12-02 14:31:26.524 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request finished HTTP/1.1 GET http://localhost/api/users/1 - 404 null application/json; charset=utf-8 1.0641ms
+2026-12-02 14:31:26.528 +05:30 [DBG] (Microsoft.Extensions.Hosting.Internal.Host) Hosting stopping
+2026-12-02 14:31:26.528 +05:30 [INF] (Microsoft.Hosting.Lifetime) Application is shutting down...
+2026-12-02 14:31:26.528 +05:30 [DBG] (Microsoft.Extensions.Hosting.Internal.Host) Hosting stopping
+2026-12-02 14:31:26.528 +05:30 [DBG] (Microsoft.Extensions.Hosting.Internal.Host) Hosting stopped
+2026-12-02 14:31:26.528 +05:30 [DBG] (Microsoft.Extensions.Hosting.Internal.Host) Hosting stopped

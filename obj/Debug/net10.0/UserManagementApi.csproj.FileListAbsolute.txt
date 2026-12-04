@@ -95,3 +95,5 @@ C:\Users\ankit\.gemini\antigravity\scratch\UserManagementApi\obj\Debug\net10.0\r
 C:\Users\ankit\.gemini\antigravity\scratch\UserManagementApi\obj\Debug\net10.0\UserManagementApi.pdb
 C:\Users\ankit\.gemini\antigravity\scratch\UserManagementApi\obj\Debug\net10.0\UserManagementApi.genruntimeconfig.cache
 C:\Users\ankit\.gemini\antigravity\scratch\UserManagementApi\obj\Debug\net10.0\ref\UserManagementApi.dll
+C:\Users\ankit\.gemini\antigravity\scratch\UserManagementApi\bin\Debug\net10.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+C:\Users\ankit\.gemini\antigravity\scratch\UserManagementApi\obj\Debug\net10.0\UserManagementApi.sourcelink.json

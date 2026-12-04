@@ -1,19 +1,36 @@
 @HostAddress = http://localhost:5080
 
+### Issue JWT access token
+# @name login
+POST {{HostAddress}}/api/auth/token
+Content-Type: application/json
+
+{
+  "user_name": "admin",
+  "password": "DevAdmin@Password123!"
+}
+
+###
+@Token = {{login.response.body.access_token}}
+
 ### Get all users
 GET {{HostAddress}}/api/users
+Authorization: Bearer {{Token}}
 Accept: application/json
 
 ### Get active users
 GET {{HostAddress}}/api/users/active
+Authorization: Bearer {{Token}}
 Accept: application/json
 
 ### Get user by User_Id
 GET {{HostAddress}}/api/users/1
+Authorization: Bearer {{Token}}
 Accept: application/json
 
 ### Create a new user
 POST {{HostAddress}}/api/users
+Authorization: Bearer {{Token}}
 Content-Type: application/json
 
 {
@@ -32,6 +49,7 @@ Content-Type: application/json
 
 ### Update an existing user
 PUT {{HostAddress}}/api/users/1
+Authorization: Bearer {{Token}}
 Content-Type: application/json
 
 {
@@ -50,3 +68,4 @@ Content-Type: application/json
 
 ### Delete a user
 DELETE {{HostAddress}}/api/users/1
+Authorization: Bearer {{Token}}

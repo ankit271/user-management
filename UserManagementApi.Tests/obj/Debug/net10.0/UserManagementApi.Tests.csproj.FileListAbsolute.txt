@@ -470,3 +470,5 @@ C:\Users\ankit\.gemini\antigravity\scratch\UserManagementApi\UserManagementApi.T
 C:\Users\ankit\.gemini\antigravity\scratch\UserManagementApi\UserManagementApi.Tests\obj\Debug\net10.0\UserManagementApi.Tests.pdb
 C:\Users\ankit\.gemini\antigravity\scratch\UserManagementApi\UserManagementApi.Tests\obj\Debug\net10.0\UserManagementApi.Tests.genruntimeconfig.cache
 C:\Users\ankit\.gemini\antigravity\scratch\UserManagementApi\UserManagementApi.Tests\obj\Debug\net10.0\ref\UserManagementApi.Tests.dll
+C:\Users\ankit\.gemini\antigravity\scratch\UserManagementApi\UserManagementApi.Tests\bin\Debug\net10.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+C:\Users\ankit\.gemini\antigravity\scratch\UserManagementApi\UserManagementApi.Tests\obj\Debug\net10.0\UserManagementApi.Tests.sourcelink.json

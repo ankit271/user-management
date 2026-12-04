@@ -1,0 +1,395 @@
+2026-12-04 09:13:50.757 +05:30 [DBG] (Microsoft.Extensions.Hosting.Internal.Host) Hosting starting
+2026-12-04 09:13:50.806 +05:30 [INF] (Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager) User profile is available. Using 'C:\Users\ankit\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-04 09:13:51.214 +05:30 [INF] (Microsoft.Hosting.Lifetime) Application started. Press Ctrl+C to shut down.
+2026-12-04 09:13:51.214 +05:30 [INF] (Microsoft.Hosting.Lifetime) Hosting environment: Development
+2026-12-04 09:13:51.215 +05:30 [INF] (Microsoft.Hosting.Lifetime) Content root path: C:\Users\ankit\.gemini\antigravity\scratch\UserManagementApi
+2026-12-04 09:13:51.215 +05:30 [DBG] (Microsoft.Extensions.Hosting.Internal.Host) Hosting started
+2026-12-04 09:13:51.278 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request starting HTTP/1.1 POST http://localhost/api/auth/token - application/json; charset=utf-8 62
+2026-12-04 09:13:51.395 +05:30 [INF] (Microsoft.AspNetCore.Routing.EndpointMiddleware) Executing endpoint 'HTTP: POST /api/auth/token => IssueToken'
+2026-12-04 09:13:51.415 +05:30 [INF] (AuthEndpoints) Issued JWT access token for test.admin
+2026-12-04 09:13:51.419 +05:30 [INF] (Microsoft.AspNetCore.Http.Result.OkObjectResult) Setting HTTP status code 200.
+2026-12-04 09:13:51.454 +05:30 [INF] (Microsoft.AspNetCore.Http.Result.OkObjectResult) Writing value of type 'TokenResponse' as Json.
+2026-12-04 09:13:51.463 +05:30 [INF] (Microsoft.AspNetCore.Routing.EndpointMiddleware) Executed endpoint 'HTTP: POST /api/auth/token => IssueToken'
+2026-12-04 09:13:51.466 +05:30 [INF] (Serilog.AspNetCore.RequestLoggingMiddleware) HTTP POST /api/auth/token responded 200 in 119.0161 ms
+2026-12-04 09:13:51.472 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request finished HTTP/1.1 POST http://localhost/api/auth/token - 200 null application/json; charset=utf-8 196.2499ms
+2026-12-04 09:13:51.498 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request starting HTTP/1.1 POST http://localhost/api/auth/token - application/json; charset=utf-8 62
+2026-12-04 09:13:51.502 +05:30 [INF] (Microsoft.AspNetCore.Routing.EndpointMiddleware) Executing endpoint 'HTTP: POST /api/auth/token => IssueToken'
+2026-12-04 09:13:51.503 +05:30 [INF] (AuthEndpoints) Issued JWT access token for test.admin
+2026-12-04 09:13:51.503 +05:30 [INF] (Microsoft.AspNetCore.Http.Result.OkObjectResult) Setting HTTP status code 200.
+2026-12-04 09:13:51.504 +05:30 [INF] (Microsoft.AspNetCore.Http.Result.OkObjectResult) Writing value of type 'TokenResponse' as Json.
+2026-12-04 09:13:51.504 +05:30 [INF] (Microsoft.AspNetCore.Routing.EndpointMiddleware) Executed endpoint 'HTTP: POST /api/auth/token => IssueToken'
+2026-12-04 09:13:51.504 +05:30 [INF] (Serilog.AspNetCore.RequestLoggingMiddleware) HTTP POST /api/auth/token responded 200 in 5.1012 ms
+2026-12-04 09:13:51.505 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request finished HTTP/1.1 POST http://localhost/api/auth/token - 200 null application/json; charset=utf-8 7.7377ms
+2026-12-04 09:13:51.511 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request starting HTTP/1.1 POST http://localhost/api/users - application/json; charset=utf-8 235
+2026-12-04 09:13:51.553 +05:30 [INF] (Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler) Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenSignatureKeyNotFoundException: IDX10517: Signature validation failed. The token's kid is missing. Keys tried: 'Microsoft.IdentityModel.Tokens.SymmetricSecurityKey, KeyId: '', InternalId: 'aW2ZuWYFYQzW8aEWvNfB9I7kGSAcv6YtSb0pUMVgAgU'. , KeyId: \r\n'.
+Number of keys in TokenValidationParameters: '1'. 
+Number of keys in Configuration: '0'.
+Exceptions caught:
+ '[PII of type 'System.String' is hidden. For more details, see https://aka.ms/IdentityModel/PII.]'.
+token: '[PII of type 'Microsoft.IdentityModel.JsonWebTokens.JsonWebToken' is hidden. For more details, see https://aka.ms/IdentityModel/PII.]'. See https://aka.ms/IDX10503 for details.
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateSignature(JsonWebToken jwtToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateSignatureAndIssuerSecurityKey(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateJWSAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+2026-12-04 09:13:51.577 +05:30 [INF] (Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler) Bearer was not authenticated. Failure message: IDX10517: Signature validation failed. The token's kid is missing. Keys tried: 'Microsoft.IdentityModel.Tokens.SymmetricSecurityKey, KeyId: '', InternalId: 'aW2ZuWYFYQzW8aEWvNfB9I7kGSAcv6YtSb0pUMVgAgU'. , KeyId: \r\n'.
+Number of keys in TokenValidationParameters: '1'. 
+Number of keys in Configuration: '0'.
+Exceptions caught:
+ '[PII of type 'System.String' is hidden. For more details, see https://aka.ms/IdentityModel/PII.]'.
+token: '[PII of type 'Microsoft.IdentityModel.JsonWebTokens.JsonWebToken' is hidden. For more details, see https://aka.ms/IdentityModel/PII.]'. See https://aka.ms/IDX10503 for details.
+2026-12-04 09:13:51.584 +05:30 [INF] (Microsoft.AspNetCore.Authorization.DefaultAuthorizationService) Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-12-04 09:13:51.589 +05:30 [INF] (Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler) AuthenticationScheme: Bearer was challenged.
+2026-12-04 09:13:51.589 +05:30 [INF] (Serilog.AspNetCore.RequestLoggingMiddleware) HTTP POST /api/users responded 401 in 77.4591 ms
+2026-12-04 09:13:51.589 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request finished HTTP/1.1 POST http://localhost/api/users - 401 null null 78.0168ms
+2026-12-04 09:13:51.632 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request starting HTTP/1.1 GET http://localhost/api/users - null null
+2026-12-04 09:13:51.635 +05:30 [INF] (Microsoft.AspNetCore.Authorization.DefaultAuthorizationService) Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-12-04 09:13:51.635 +05:30 [INF] (Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler) AuthenticationScheme: Bearer was challenged.
+2026-12-04 09:13:51.635 +05:30 [INF] (Serilog.AspNetCore.RequestLoggingMiddleware) HTTP GET /api/users responded 401 in 2.7675 ms
+2026-12-04 09:13:51.636 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request finished HTTP/1.1 GET http://localhost/api/users - 401 null null 3.7576ms
+2026-12-04 09:13:51.637 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request starting HTTP/1.1 GET http://localhost/api/users/active - null null
+2026-12-04 09:13:51.639 +05:30 [INF] (Microsoft.AspNetCore.Authorization.DefaultAuthorizationService) Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-12-04 09:13:51.640 +05:30 [INF] (Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler) AuthenticationScheme: Bearer was challenged.
+2026-12-04 09:13:51.640 +05:30 [INF] (Serilog.AspNetCore.RequestLoggingMiddleware) HTTP GET /api/users/active responded 401 in 2.2902 ms
+2026-12-04 09:13:51.640 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request finished HTTP/1.1 GET http://localhost/api/users/active - 401 null null 2.806ms
+2026-12-04 09:13:51.640 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request starting HTTP/1.1 GET http://localhost/api/users/1 - null null
+2026-12-04 09:13:51.642 +05:30 [INF] (Microsoft.AspNetCore.Authorization.DefaultAuthorizationService) Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-12-04 09:13:51.644 +05:30 [INF] (Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler) AuthenticationScheme: Bearer was challenged.
+2026-12-04 09:13:51.644 +05:30 [INF] (Serilog.AspNetCore.RequestLoggingMiddleware) HTTP GET /api/users/1 responded 401 in 2.1187 ms
+2026-12-04 09:13:51.644 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request finished HTTP/1.1 GET http://localhost/api/users/1 - 401 null null 3.5807ms
+2026-12-04 09:13:51.645 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request starting HTTP/1.1 POST http://localhost/api/users - application/json; charset=utf-8 207
+2026-12-04 09:13:51.646 +05:30 [INF] (Microsoft.AspNetCore.Authorization.DefaultAuthorizationService) Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-12-04 09:13:51.646 +05:30 [INF] (Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler) AuthenticationScheme: Bearer was challenged.
+2026-12-04 09:13:51.646 +05:30 [INF] (Serilog.AspNetCore.RequestLoggingMiddleware) HTTP POST /api/users responded 401 in 0.6545 ms
+2026-12-04 09:13:51.646 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request finished HTTP/1.1 POST http://localhost/api/users - 401 null null 1.1445ms
+2026-12-04 09:13:51.650 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request starting HTTP/1.1 PUT http://localhost/api/users/1 - application/json; charset=utf-8 207
+2026-12-04 09:13:51.651 +05:30 [INF] (Microsoft.AspNetCore.Authorization.DefaultAuthorizationService) Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-12-04 09:13:51.651 +05:30 [INF] (Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler) AuthenticationScheme: Bearer was challenged.
+2026-12-04 09:13:51.651 +05:30 [INF] (Serilog.AspNetCore.RequestLoggingMiddleware) HTTP PUT /api/users/1 responded 401 in 0.5771 ms
+2026-12-04 09:13:51.651 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request finished HTTP/1.1 PUT http://localhost/api/users/1 - 401 null null 1.2403ms
+2026-12-04 09:13:51.652 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request starting HTTP/1.1 DELETE http://localhost/api/users/1 - null null
+2026-12-04 09:13:51.652 +05:30 [INF] (Microsoft.AspNetCore.Authorization.DefaultAuthorizationService) Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-12-04 09:13:51.652 +05:30 [INF] (Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler) AuthenticationScheme: Bearer was challenged.
+2026-12-04 09:13:51.652 +05:30 [INF] (Serilog.AspNetCore.RequestLoggingMiddleware) HTTP DELETE /api/users/1 responded 401 in 0.4586 ms
+2026-12-04 09:13:51.652 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request finished HTTP/1.1 DELETE http://localhost/api/users/1 - 401 null null 0.7464ms
+2026-12-04 09:13:51.655 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request starting HTTP/1.1 POST http://localhost/api/auth/token - application/json; charset=utf-8 30
+2026-12-04 09:13:51.656 +05:30 [INF] (Microsoft.AspNetCore.Routing.EndpointMiddleware) Executing endpoint 'HTTP: POST /api/auth/token => IssueToken'
+2026-12-04 09:13:51.662 +05:30 [WRN] (UserManagementApi.Filters.ValidationFilter) Validation failed for LoginRequest on POST /api/auth/token: ["{ PropertyName = UserName, ErrorMessage = user_name is required. }","{ PropertyName = Password, ErrorMessage = password is required. }"]
+2026-12-04 09:13:51.670 +05:30 [INF] (Microsoft.AspNetCore.Http.HttpResults.ValidationProblem) Setting HTTP status code 400.
+2026-12-04 09:13:51.701 +05:30 [INF] (Microsoft.AspNetCore.Routing.EndpointMiddleware) Executed endpoint 'HTTP: POST /api/auth/token => IssueToken'
+2026-12-04 09:13:51.701 +05:30 [INF] (Serilog.AspNetCore.RequestLoggingMiddleware) HTTP POST /api/auth/token responded 400 in 45.6591 ms
+2026-12-04 09:13:51.701 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request finished HTTP/1.1 POST http://localhost/api/auth/token - 400 null application/problem+json 46.132ms
+2026-12-04 09:13:51.720 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request starting HTTP/1.1 POST http://localhost/api/auth/token - application/json; charset=utf-8 54
+2026-12-04 09:13:51.720 +05:30 [INF] (Microsoft.AspNetCore.Routing.EndpointMiddleware) Executing endpoint 'HTTP: POST /api/auth/token => IssueToken'
+2026-12-04 09:13:51.721 +05:30 [WRN] (AuthEndpoints) Authentication failed for user_name test.admin
+2026-12-04 09:13:51.721 +05:30 [INF] (Microsoft.AspNetCore.Http.HttpResults.ProblemHttpResult) Setting HTTP status code 401.
+2026-12-04 09:13:51.723 +05:30 [INF] (Microsoft.AspNetCore.Routing.EndpointMiddleware) Executed endpoint 'HTTP: POST /api/auth/token => IssueToken'
+2026-12-04 09:13:51.723 +05:30 [INF] (Serilog.AspNetCore.RequestLoggingMiddleware) HTTP POST /api/auth/token responded 401 in 3.2729 ms
+2026-12-04 09:13:51.723 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request finished HTTP/1.1 POST http://localhost/api/auth/token - 401 null application/problem+json 3.7585ms
+2026-12-04 09:13:51.733 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request starting HTTP/1.1 POST http://localhost/api/auth/token - application/json; charset=utf-8 62
+2026-12-04 09:13:51.734 +05:30 [INF] (Microsoft.AspNetCore.Routing.EndpointMiddleware) Executing endpoint 'HTTP: POST /api/auth/token => IssueToken'
+2026-12-04 09:13:51.735 +05:30 [INF] (AuthEndpoints) Issued JWT access token for test.admin
+2026-12-04 09:13:51.735 +05:30 [INF] (Microsoft.AspNetCore.Http.Result.OkObjectResult) Setting HTTP status code 200.
+2026-12-04 09:13:51.735 +05:30 [INF] (Microsoft.AspNetCore.Http.Result.OkObjectResult) Writing value of type 'TokenResponse' as Json.
+2026-12-04 09:13:51.735 +05:30 [INF] (Microsoft.AspNetCore.Routing.EndpointMiddleware) Executed endpoint 'HTTP: POST /api/auth/token => IssueToken'
+2026-12-04 09:13:51.736 +05:30 [INF] (Serilog.AspNetCore.RequestLoggingMiddleware) HTTP POST /api/auth/token responded 200 in 1.9823 ms
+2026-12-04 09:13:51.736 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request finished HTTP/1.1 POST http://localhost/api/auth/token - 200 null application/json; charset=utf-8 2.5221ms
+2026-12-04 09:13:51.738 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request starting HTTP/1.1 POST http://localhost/api/users - application/json; charset=utf-8 245
+2026-12-04 09:13:51.739 +05:30 [INF] (Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler) Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenSignatureKeyNotFoundException: IDX10517: Signature validation failed. The token's kid is missing. Keys tried: 'Microsoft.IdentityModel.Tokens.SymmetricSecurityKey, KeyId: '', InternalId: 'aW2ZuWYFYQzW8aEWvNfB9I7kGSAcv6YtSb0pUMVgAgU'. , KeyId: \r\n'.
+Number of keys in TokenValidationParameters: '1'. 
+Number of keys in Configuration: '0'.
+Exceptions caught:
+ '[PII of type 'System.String' is hidden. For more details, see https://aka.ms/IdentityModel/PII.]'.
+token: '[PII of type 'Microsoft.IdentityModel.JsonWebTokens.JsonWebToken' is hidden. For more details, see https://aka.ms/IdentityModel/PII.]'. See https://aka.ms/IDX10503 for details.
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateSignature(JsonWebToken jwtToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateSignatureAndIssuerSecurityKey(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateJWSAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+2026-12-04 09:13:51.740 +05:30 [INF] (Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler) Bearer was not authenticated. Failure message: IDX10517: Signature validation failed. The token's kid is missing. Keys tried: 'Microsoft.IdentityModel.Tokens.SymmetricSecurityKey, KeyId: '', InternalId: 'aW2ZuWYFYQzW8aEWvNfB9I7kGSAcv6YtSb0pUMVgAgU'. , KeyId: \r\n'.
+Number of keys in TokenValidationParameters: '1'. 
+Number of keys in Configuration: '0'.
+Exceptions caught:
+ '[PII of type 'System.String' is hidden. For more details, see https://aka.ms/IdentityModel/PII.]'.
+token: '[PII of type 'Microsoft.IdentityModel.JsonWebTokens.JsonWebToken' is hidden. For more details, see https://aka.ms/IdentityModel/PII.]'. See https://aka.ms/IDX10503 for details.
+2026-12-04 09:13:51.740 +05:30 [INF] (Microsoft.AspNetCore.Authorization.DefaultAuthorizationService) Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-12-04 09:13:51.741 +05:30 [INF] (Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler) AuthenticationScheme: Bearer was challenged.
+2026-12-04 09:13:51.741 +05:30 [INF] (Serilog.AspNetCore.RequestLoggingMiddleware) HTTP POST /api/users responded 401 in 2.2712 ms
+2026-12-04 09:13:51.741 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request finished HTTP/1.1 POST http://localhost/api/users - 401 null null 2.7606ms
+2026-12-04 09:13:51.741 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request starting HTTP/1.1 POST http://localhost/api/users - application/json; charset=utf-8 246
+2026-12-04 09:13:51.742 +05:30 [INF] (Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler) Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenSignatureKeyNotFoundException: IDX10517: Signature validation failed. The token's kid is missing. Keys tried: 'Microsoft.IdentityModel.Tokens.SymmetricSecurityKey, KeyId: '', InternalId: 'aW2ZuWYFYQzW8aEWvNfB9I7kGSAcv6YtSb0pUMVgAgU'. , KeyId: \r\n'.
+Number of keys in TokenValidationParameters: '1'. 
+Number of keys in Configuration: '0'.
+Exceptions caught:
+ '[PII of type 'System.String' is hidden. For more details, see https://aka.ms/IdentityModel/PII.]'.
+token: '[PII of type 'Microsoft.IdentityModel.JsonWebTokens.JsonWebToken' is hidden. For more details, see https://aka.ms/IdentityModel/PII.]'. See https://aka.ms/IDX10503 for details.
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateSignature(JsonWebToken jwtToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateSignatureAndIssuerSecurityKey(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateJWSAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+2026-12-04 09:13:51.743 +05:30 [INF] (Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler) Bearer was not authenticated. Failure message: IDX10517: Signature validation failed. The token's kid is missing. Keys tried: 'Microsoft.IdentityModel.Tokens.SymmetricSecurityKey, KeyId: '', InternalId: 'aW2ZuWYFYQzW8aEWvNfB9I7kGSAcv6YtSb0pUMVgAgU'. , KeyId: \r\n'.
+Number of keys in TokenValidationParameters: '1'. 
+Number of keys in Configuration: '0'.
+Exceptions caught:
+ '[PII of type 'System.String' is hidden. For more details, see https://aka.ms/IdentityModel/PII.]'.
+token: '[PII of type 'Microsoft.IdentityModel.JsonWebTokens.JsonWebToken' is hidden. For more details, see https://aka.ms/IdentityModel/PII.]'. See https://aka.ms/IDX10503 for details.
+2026-12-04 09:13:51.743 +05:30 [INF] (Microsoft.AspNetCore.Authorization.DefaultAuthorizationService) Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-12-04 09:13:51.743 +05:30 [INF] (Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler) AuthenticationScheme: Bearer was challenged.
+2026-12-04 09:13:51.743 +05:30 [INF] (Serilog.AspNetCore.RequestLoggingMiddleware) HTTP POST /api/users responded 401 in 1.4959 ms
+2026-12-04 09:13:51.743 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request finished HTTP/1.1 POST http://localhost/api/users - 401 null null 2.0273ms
+2026-12-04 09:13:51.749 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request starting HTTP/1.1 GET http://localhost/api/users - null null
+2026-12-04 09:13:51.750 +05:30 [INF] (Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler) Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EncodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.ReadToken(ReadOnlyMemory`1 encodedTokenMemory)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken..ctor(String jwtEncodedString, TryReadJwtClaim tryReadJwtClaim)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ReadToken(String token, TokenValidationParameters validationParameters)
+2026-12-04 09:13:51.750 +05:30 [INF] (Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler) Bearer was not authenticated. Failure message: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EncodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+2026-12-04 09:13:51.750 +05:30 [INF] (Microsoft.AspNetCore.Authorization.DefaultAuthorizationService) Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-12-04 09:13:51.751 +05:30 [INF] (Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler) AuthenticationScheme: Bearer was challenged.
+2026-12-04 09:13:51.751 +05:30 [INF] (Serilog.AspNetCore.RequestLoggingMiddleware) HTTP GET /api/users responded 401 in 1.1832 ms
+2026-12-04 09:13:51.751 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request finished HTTP/1.1 GET http://localhost/api/users - 401 null null 1.9754ms
+2026-12-04 09:13:51.758 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request starting HTTP/1.1 POST http://localhost/api/auth/token - application/json; charset=utf-8 62
+2026-12-04 09:13:51.758 +05:30 [INF] (Microsoft.AspNetCore.Routing.EndpointMiddleware) Executing endpoint 'HTTP: POST /api/auth/token => IssueToken'
+2026-12-04 09:13:51.759 +05:30 [INF] (AuthEndpoints) Issued JWT access token for test.admin
+2026-12-04 09:13:51.759 +05:30 [INF] (Microsoft.AspNetCore.Http.Result.OkObjectResult) Setting HTTP status code 200.
+2026-12-04 09:13:51.760 +05:30 [INF] (Microsoft.AspNetCore.Http.Result.OkObjectResult) Writing value of type 'TokenResponse' as Json.
+2026-12-04 09:13:51.761 +05:30 [INF] (Microsoft.AspNetCore.Routing.EndpointMiddleware) Executed endpoint 'HTTP: POST /api/auth/token => IssueToken'
+2026-12-04 09:13:51.761 +05:30 [INF] (Serilog.AspNetCore.RequestLoggingMiddleware) HTTP POST /api/auth/token responded 200 in 2.9087 ms
+2026-12-04 09:13:51.761 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request finished HTTP/1.1 POST http://localhost/api/auth/token - 200 null application/json; charset=utf-8 3.5422ms
+2026-12-04 09:13:51.763 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request starting HTTP/1.1 POST http://localhost/api/users - application/json; charset=utf-8 257
+2026-12-04 09:13:51.764 +05:30 [INF] (Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler) Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenSignatureKeyNotFoundException: IDX10517: Signature validation failed. The token's kid is missing. Keys tried: 'Microsoft.IdentityModel.Tokens.SymmetricSecurityKey, KeyId: '', InternalId: 'aW2ZuWYFYQzW8aEWvNfB9I7kGSAcv6YtSb0pUMVgAgU'. , KeyId: \r\n'.
+Number of keys in TokenValidationParameters: '1'. 
+Number of keys in Configuration: '0'.
+Exceptions caught:
+ '[PII of type 'System.String' is hidden. For more details, see https://aka.ms/IdentityModel/PII.]'.
+token: '[PII of type 'Microsoft.IdentityModel.JsonWebTokens.JsonWebToken' is hidden. For more details, see https://aka.ms/IdentityModel/PII.]'. See https://aka.ms/IDX10503 for details.
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateSignature(JsonWebToken jwtToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateSignatureAndIssuerSecurityKey(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateJWSAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+2026-12-04 09:13:51.764 +05:30 [INF] (Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler) Bearer was not authenticated. Failure message: IDX10517: Signature validation failed. The token's kid is missing. Keys tried: 'Microsoft.IdentityModel.Tokens.SymmetricSecurityKey, KeyId: '', InternalId: 'aW2ZuWYFYQzW8aEWvNfB9I7kGSAcv6YtSb0pUMVgAgU'. , KeyId: \r\n'.
+Number of keys in TokenValidationParameters: '1'. 
+Number of keys in Configuration: '0'.
+Exceptions caught:
+ '[PII of type 'System.String' is hidden. For more details, see https://aka.ms/IdentityModel/PII.]'.
+token: '[PII of type 'Microsoft.IdentityModel.JsonWebTokens.JsonWebToken' is hidden. For more details, see https://aka.ms/IdentityModel/PII.]'. See https://aka.ms/IDX10503 for details.
+2026-12-04 09:13:51.765 +05:30 [INF] (Microsoft.AspNetCore.Authorization.DefaultAuthorizationService) Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-12-04 09:13:51.765 +05:30 [INF] (Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler) AuthenticationScheme: Bearer was challenged.
+2026-12-04 09:13:51.765 +05:30 [INF] (Serilog.AspNetCore.RequestLoggingMiddleware) HTTP POST /api/users responded 401 in 1.5346 ms
+2026-12-04 09:13:51.765 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request finished HTTP/1.1 POST http://localhost/api/users - 401 null null 2.0254ms
+2026-12-04 09:13:51.772 +05:30 [DBG] (Microsoft.Extensions.Hosting.Internal.Host) Hosting stopping
+2026-12-04 09:13:51.772 +05:30 [INF] (Microsoft.Hosting.Lifetime) Application is shutting down...
+2026-12-04 09:13:51.773 +05:30 [DBG] (Microsoft.Extensions.Hosting.Internal.Host) Hosting stopping
+2026-12-04 09:13:51.774 +05:30 [DBG] (Microsoft.Extensions.Hosting.Internal.Host) Hosting stopped
+2026-12-04 09:13:51.774 +05:30 [DBG] (Microsoft.Extensions.Hosting.Internal.Host) Hosting stopped
+2026-12-04 09:14:53.064 +05:30 [DBG] (Microsoft.Extensions.Hosting.Internal.Host) Hosting starting
+2026-12-04 09:14:53.132 +05:30 [INF] (Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager) User profile is available. Using 'C:\Users\ankit\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-04 09:14:53.345 +05:30 [INF] (Microsoft.Hosting.Lifetime) Application started. Press Ctrl+C to shut down.
+2026-12-04 09:14:53.345 +05:30 [INF] (Microsoft.Hosting.Lifetime) Hosting environment: Development
+2026-12-04 09:14:53.345 +05:30 [INF] (Microsoft.Hosting.Lifetime) Content root path: C:\Users\ankit\.gemini\antigravity\scratch\UserManagementApi
+2026-12-04 09:14:53.345 +05:30 [DBG] (Microsoft.Extensions.Hosting.Internal.Host) Hosting started
+2026-12-04 09:14:53.429 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request starting HTTP/1.1 POST http://localhost/api/auth/token - application/json; charset=utf-8 62
+2026-12-04 09:14:53.533 +05:30 [INF] (Microsoft.AspNetCore.Routing.EndpointMiddleware) Executing endpoint 'HTTP: POST /api/auth/token => IssueToken'
+2026-12-04 09:14:53.555 +05:30 [INF] (AuthEndpoints) Issued JWT access token for test.admin
+2026-12-04 09:14:53.559 +05:30 [INF] (Microsoft.AspNetCore.Http.Result.OkObjectResult) Setting HTTP status code 200.
+2026-12-04 09:14:53.575 +05:30 [INF] (Microsoft.AspNetCore.Http.Result.OkObjectResult) Writing value of type 'TokenResponse' as Json.
+2026-12-04 09:14:53.588 +05:30 [INF] (Microsoft.AspNetCore.Routing.EndpointMiddleware) Executed endpoint 'HTTP: POST /api/auth/token => IssueToken'
+2026-12-04 09:14:53.591 +05:30 [INF] (Serilog.AspNetCore.RequestLoggingMiddleware) HTTP POST /api/auth/token responded 200 in 88.8906 ms
+2026-12-04 09:14:53.597 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request finished HTTP/1.1 POST http://localhost/api/auth/token - 200 null application/json; charset=utf-8 170.9487ms
+2026-12-04 09:14:53.627 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request starting HTTP/1.1 POST http://localhost/api/auth/token - application/json; charset=utf-8 62
+2026-12-04 09:14:53.631 +05:30 [INF] (Microsoft.AspNetCore.Routing.EndpointMiddleware) Executing endpoint 'HTTP: POST /api/auth/token => IssueToken'
+2026-12-04 09:14:53.633 +05:30 [INF] (AuthEndpoints) Issued JWT access token for test.admin
+2026-12-04 09:14:53.633 +05:30 [INF] (Microsoft.AspNetCore.Http.Result.OkObjectResult) Setting HTTP status code 200.
+2026-12-04 09:14:53.633 +05:30 [INF] (Microsoft.AspNetCore.Http.Result.OkObjectResult) Writing value of type 'TokenResponse' as Json.
+2026-12-04 09:14:53.635 +05:30 [INF] (Microsoft.AspNetCore.Routing.EndpointMiddleware) Executed endpoint 'HTTP: POST /api/auth/token => IssueToken'
+2026-12-04 09:14:53.635 +05:30 [INF] (Serilog.AspNetCore.RequestLoggingMiddleware) HTTP POST /api/auth/token responded 200 in 6.5133 ms
+2026-12-04 09:14:53.636 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request finished HTTP/1.1 POST http://localhost/api/auth/token - 200 null application/json; charset=utf-8 10.2319ms
+2026-12-04 09:14:53.652 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request starting HTTP/1.1 POST http://localhost/api/users - application/json; charset=utf-8 235
+2026-12-04 09:14:53.710 +05:30 [INF] (Microsoft.AspNetCore.Routing.EndpointMiddleware) Executing endpoint 'HTTP: POST /api/users/ => CreateUser'
+2026-12-04 09:14:53.718 +05:30 [WRN] (UserManagementApi.Filters.ValidationFilter) Validation failed for CreateUserRequest on POST /api/users: ["{ PropertyName = EmailId, ErrorMessage = email_id must be a valid email address. }","{ PropertyName = FirstName, ErrorMessage = firstname is required. }","{ PropertyName = role, ErrorMessage = User must select at least one role (is_business_owner, is_business_approver, is_admin, or is_guest_user). }"]
+2026-12-04 09:14:53.727 +05:30 [INF] (Microsoft.AspNetCore.Http.HttpResults.ValidationProblem) Setting HTTP status code 400.
+2026-12-04 09:14:53.757 +05:30 [INF] (Microsoft.AspNetCore.Routing.EndpointMiddleware) Executed endpoint 'HTTP: POST /api/users/ => CreateUser'
+2026-12-04 09:14:53.758 +05:30 [INF] (Serilog.AspNetCore.RequestLoggingMiddleware) HTTP POST /api/users responded 400 in 105.1825 ms
+2026-12-04 09:14:53.758 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request finished HTTP/1.1 POST http://localhost/api/users - 400 null application/problem+json 105.8367ms
+2026-12-04 09:14:53.764 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request starting HTTP/1.1 GET http://localhost/api/users - null null
+2026-12-04 09:14:53.767 +05:30 [INF] (Microsoft.AspNetCore.Authorization.DefaultAuthorizationService) Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-12-04 09:14:53.771 +05:30 [INF] (Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler) AuthenticationScheme: Bearer was challenged.
+2026-12-04 09:14:53.772 +05:30 [INF] (Serilog.AspNetCore.RequestLoggingMiddleware) HTTP GET /api/users responded 401 in 7.0924 ms
+2026-12-04 09:14:53.773 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request finished HTTP/1.1 GET http://localhost/api/users - 401 null null 9.1681ms
+2026-12-04 09:14:53.778 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request starting HTTP/1.1 GET http://localhost/api/users/active - null null
+2026-12-04 09:14:53.780 +05:30 [INF] (Microsoft.AspNetCore.Authorization.DefaultAuthorizationService) Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-12-04 09:14:53.780 +05:30 [INF] (Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler) AuthenticationScheme: Bearer was challenged.
+2026-12-04 09:14:53.781 +05:30 [INF] (Serilog.AspNetCore.RequestLoggingMiddleware) HTTP GET /api/users/active responded 401 in 2.3527 ms
+2026-12-04 09:14:53.781 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request finished HTTP/1.1 GET http://localhost/api/users/active - 401 null null 2.7324ms
+2026-12-04 09:14:53.781 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request starting HTTP/1.1 GET http://localhost/api/users/1 - null null
+2026-12-04 09:14:53.782 +05:30 [INF] (Microsoft.AspNetCore.Authorization.DefaultAuthorizationService) Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-12-04 09:14:53.782 +05:30 [INF] (Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler) AuthenticationScheme: Bearer was challenged.
+2026-12-04 09:14:53.782 +05:30 [INF] (Serilog.AspNetCore.RequestLoggingMiddleware) HTTP GET /api/users/1 responded 401 in 0.3717 ms
+2026-12-04 09:14:53.782 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request finished HTTP/1.1 GET http://localhost/api/users/1 - 401 null null 1.4046ms
+2026-12-04 09:14:53.783 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request starting HTTP/1.1 POST http://localhost/api/users - application/json; charset=utf-8 207
+2026-12-04 09:14:53.783 +05:30 [INF] (Microsoft.AspNetCore.Authorization.DefaultAuthorizationService) Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-12-04 09:14:53.783 +05:30 [INF] (Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler) AuthenticationScheme: Bearer was challenged.
+2026-12-04 09:14:53.783 +05:30 [INF] (Serilog.AspNetCore.RequestLoggingMiddleware) HTTP POST /api/users responded 401 in 0.3034 ms
+2026-12-04 09:14:53.783 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request finished HTTP/1.1 POST http://localhost/api/users - 401 null null 0.5176ms
+2026-12-04 09:14:53.786 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request starting HTTP/1.1 PUT http://localhost/api/users/1 - application/json; charset=utf-8 207
+2026-12-04 09:14:53.786 +05:30 [INF] (Microsoft.AspNetCore.Authorization.DefaultAuthorizationService) Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-12-04 09:14:53.786 +05:30 [INF] (Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler) AuthenticationScheme: Bearer was challenged.
+2026-12-04 09:14:53.786 +05:30 [INF] (Serilog.AspNetCore.RequestLoggingMiddleware) HTTP PUT /api/users/1 responded 401 in 0.4156 ms
+2026-12-04 09:14:53.786 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request finished HTTP/1.1 PUT http://localhost/api/users/1 - 401 null null 0.8876ms
+2026-12-04 09:14:53.787 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request starting HTTP/1.1 DELETE http://localhost/api/users/1 - null null
+2026-12-04 09:14:53.787 +05:30 [INF] (Microsoft.AspNetCore.Authorization.DefaultAuthorizationService) Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-12-04 09:14:53.787 +05:30 [INF] (Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler) AuthenticationScheme: Bearer was challenged.
+2026-12-04 09:14:53.787 +05:30 [INF] (Serilog.AspNetCore.RequestLoggingMiddleware) HTTP DELETE /api/users/1 responded 401 in 0.2577 ms
+2026-12-04 09:14:53.787 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request finished HTTP/1.1 DELETE http://localhost/api/users/1 - 401 null null 0.4761ms
+2026-12-04 09:14:53.794 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request starting HTTP/1.1 POST http://localhost/api/auth/token - application/json; charset=utf-8 30
+2026-12-04 09:14:53.794 +05:30 [INF] (Microsoft.AspNetCore.Routing.EndpointMiddleware) Executing endpoint 'HTTP: POST /api/auth/token => IssueToken'
+2026-12-04 09:14:53.796 +05:30 [WRN] (UserManagementApi.Filters.ValidationFilter) Validation failed for LoginRequest on POST /api/auth/token: ["{ PropertyName = UserName, ErrorMessage = user_name is required. }","{ PropertyName = Password, ErrorMessage = password is required. }"]
+2026-12-04 09:14:53.797 +05:30 [INF] (Microsoft.AspNetCore.Http.HttpResults.ValidationProblem) Setting HTTP status code 400.
+2026-12-04 09:14:53.797 +05:30 [INF] (Microsoft.AspNetCore.Routing.EndpointMiddleware) Executed endpoint 'HTTP: POST /api/auth/token => IssueToken'
+2026-12-04 09:14:53.798 +05:30 [INF] (Serilog.AspNetCore.RequestLoggingMiddleware) HTTP POST /api/auth/token responded 400 in 3.5185 ms
+2026-12-04 09:14:53.798 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request finished HTTP/1.1 POST http://localhost/api/auth/token - 400 null application/problem+json 4.054ms
+2026-12-04 09:14:53.801 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request starting HTTP/1.1 POST http://localhost/api/auth/token - application/json; charset=utf-8 54
+2026-12-04 09:14:53.802 +05:30 [INF] (Microsoft.AspNetCore.Routing.EndpointMiddleware) Executing endpoint 'HTTP: POST /api/auth/token => IssueToken'
+2026-12-04 09:14:53.802 +05:30 [WRN] (AuthEndpoints) Authentication failed for user_name test.admin
+2026-12-04 09:14:53.803 +05:30 [INF] (Microsoft.AspNetCore.Http.HttpResults.ProblemHttpResult) Setting HTTP status code 401.
+2026-12-04 09:14:53.805 +05:30 [INF] (Microsoft.AspNetCore.Routing.EndpointMiddleware) Executed endpoint 'HTTP: POST /api/auth/token => IssueToken'
+2026-12-04 09:14:53.805 +05:30 [INF] (Serilog.AspNetCore.RequestLoggingMiddleware) HTTP POST /api/auth/token responded 401 in 2.8218 ms
+2026-12-04 09:14:53.805 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request finished HTTP/1.1 POST http://localhost/api/auth/token - 401 null application/problem+json 3.3745ms
+2026-12-04 09:14:53.822 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request starting HTTP/1.1 POST http://localhost/api/auth/token - application/json; charset=utf-8 62
+2026-12-04 09:14:53.823 +05:30 [INF] (Microsoft.AspNetCore.Routing.EndpointMiddleware) Executing endpoint 'HTTP: POST /api/auth/token => IssueToken'
+2026-12-04 09:14:53.823 +05:30 [INF] (AuthEndpoints) Issued JWT access token for test.admin
+2026-12-04 09:14:53.823 +05:30 [INF] (Microsoft.AspNetCore.Http.Result.OkObjectResult) Setting HTTP status code 200.
+2026-12-04 09:14:53.823 +05:30 [INF] (Microsoft.AspNetCore.Http.Result.OkObjectResult) Writing value of type 'TokenResponse' as Json.
+2026-12-04 09:14:53.824 +05:30 [INF] (Microsoft.AspNetCore.Routing.EndpointMiddleware) Executed endpoint 'HTTP: POST /api/auth/token => IssueToken'
+2026-12-04 09:14:53.824 +05:30 [INF] (Serilog.AspNetCore.RequestLoggingMiddleware) HTTP POST /api/auth/token responded 200 in 1.4797 ms
+2026-12-04 09:14:53.824 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request finished HTTP/1.1 POST http://localhost/api/auth/token - 200 null application/json; charset=utf-8 1.9047ms
+2026-12-04 09:14:53.827 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request starting HTTP/1.1 POST http://localhost/api/users - application/json; charset=utf-8 245
+2026-12-04 09:14:53.828 +05:30 [INF] (Microsoft.AspNetCore.Routing.EndpointMiddleware) Executing endpoint 'HTTP: POST /api/users/ => CreateUser'
+2026-12-04 09:14:53.837 +05:30 [INF] (Microsoft.AspNetCore.Http.Result.CreatedResult) Setting HTTP status code 201.
+2026-12-04 09:14:53.845 +05:30 [INF] (Microsoft.AspNetCore.Http.Result.CreatedResult) Writing value of type 'UserResponse' as Json.
+2026-12-04 09:14:53.851 +05:30 [INF] (Microsoft.AspNetCore.Routing.EndpointMiddleware) Executed endpoint 'HTTP: POST /api/users/ => CreateUser'
+2026-12-04 09:14:53.851 +05:30 [INF] (Serilog.AspNetCore.RequestLoggingMiddleware) HTTP POST /api/users responded 201 in 23.3517 ms
+2026-12-04 09:14:53.851 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request finished HTTP/1.1 POST http://localhost/api/users - 201 null application/json; charset=utf-8 23.765ms
+2026-12-04 09:14:53.869 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request starting HTTP/1.1 POST http://localhost/api/users - application/json; charset=utf-8 246
+2026-12-04 09:14:53.870 +05:30 [INF] (Microsoft.AspNetCore.Routing.EndpointMiddleware) Executing endpoint 'HTTP: POST /api/users/ => CreateUser'
+2026-12-04 09:14:53.873 +05:30 [INF] (Microsoft.AspNetCore.Http.Result.CreatedResult) Setting HTTP status code 201.
+2026-12-04 09:14:53.873 +05:30 [INF] (Microsoft.AspNetCore.Http.Result.CreatedResult) Writing value of type 'UserResponse' as Json.
+2026-12-04 09:14:53.873 +05:30 [INF] (Microsoft.AspNetCore.Routing.EndpointMiddleware) Executed endpoint 'HTTP: POST /api/users/ => CreateUser'
+2026-12-04 09:14:53.873 +05:30 [INF] (Serilog.AspNetCore.RequestLoggingMiddleware) HTTP POST /api/users responded 201 in 3.6775 ms
+2026-12-04 09:14:53.873 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request finished HTTP/1.1 POST http://localhost/api/users - 201 null application/json; charset=utf-8 4.0761ms
+2026-12-04 09:14:53.880 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request starting HTTP/1.1 POST http://localhost/api/users - application/json; charset=utf-8 244
+2026-12-04 09:14:53.881 +05:30 [INF] (Microsoft.AspNetCore.Routing.EndpointMiddleware) Executing endpoint 'HTTP: POST /api/users/ => CreateUser'
+2026-12-04 09:14:53.883 +05:30 [INF] (Microsoft.AspNetCore.Http.Result.ConflictObjectResult) Setting HTTP status code 409.
+2026-12-04 09:14:53.883 +05:30 [INF] (Microsoft.AspNetCore.Http.Result.ConflictObjectResult) Writing value of type 'ProblemDetails' as Json.
+2026-12-04 09:14:53.883 +05:30 [INF] (Microsoft.AspNetCore.Routing.EndpointMiddleware) Executed endpoint 'HTTP: POST /api/users/ => CreateUser'
+2026-12-04 09:14:53.884 +05:30 [INF] (Serilog.AspNetCore.RequestLoggingMiddleware) HTTP POST /api/users responded 409 in 2.7440 ms
+2026-12-04 09:14:53.884 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request finished HTTP/1.1 POST http://localhost/api/users - 409 null application/json; charset=utf-8 3.2888ms
+2026-12-04 09:14:53.884 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request starting HTTP/1.1 PUT http://localhost/api/users/2 - application/json; charset=utf-8 246
+2026-12-04 09:14:53.885 +05:30 [INF] (Microsoft.AspNetCore.Routing.EndpointMiddleware) Executing endpoint 'HTTP: PUT /api/users/{id:int} => UpdateUser'
+2026-12-04 09:14:53.894 +05:30 [INF] (Microsoft.AspNetCore.Http.Result.ConflictObjectResult) Setting HTTP status code 409.
+2026-12-04 09:14:53.895 +05:30 [INF] (Microsoft.AspNetCore.Http.Result.ConflictObjectResult) Writing value of type 'ProblemDetails' as Json.
+2026-12-04 09:14:53.895 +05:30 [INF] (Microsoft.AspNetCore.Routing.EndpointMiddleware) Executed endpoint 'HTTP: PUT /api/users/{id:int} => UpdateUser'
+2026-12-04 09:14:53.895 +05:30 [INF] (Serilog.AspNetCore.RequestLoggingMiddleware) HTTP PUT /api/users/2 responded 409 in 10.7731 ms
+2026-12-04 09:14:53.895 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request finished HTTP/1.1 PUT http://localhost/api/users/2 - 409 null application/json; charset=utf-8 11.0919ms
+2026-12-04 09:14:53.898 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request starting HTTP/1.1 GET http://localhost/api/users - null null
+2026-12-04 09:14:53.902 +05:30 [INF] (Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler) Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EncodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.ReadToken(ReadOnlyMemory`1 encodedTokenMemory)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken..ctor(String jwtEncodedString, TryReadJwtClaim tryReadJwtClaim)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ReadToken(String token, TokenValidationParameters validationParameters)
+2026-12-04 09:14:53.916 +05:30 [INF] (Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler) Bearer was not authenticated. Failure message: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EncodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+2026-12-04 09:14:53.916 +05:30 [INF] (Microsoft.AspNetCore.Authorization.DefaultAuthorizationService) Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-12-04 09:14:53.918 +05:30 [INF] (Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler) AuthenticationScheme: Bearer was challenged.
+2026-12-04 09:14:53.918 +05:30 [INF] (Serilog.AspNetCore.RequestLoggingMiddleware) HTTP GET /api/users responded 401 in 19.9930 ms
+2026-12-04 09:14:53.919 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request finished HTTP/1.1 GET http://localhost/api/users - 401 null null 20.8237ms
+2026-12-04 09:14:53.924 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request starting HTTP/1.1 POST http://localhost/api/auth/token - application/json; charset=utf-8 62
+2026-12-04 09:14:53.925 +05:30 [INF] (Microsoft.AspNetCore.Routing.EndpointMiddleware) Executing endpoint 'HTTP: POST /api/auth/token => IssueToken'
+2026-12-04 09:14:53.926 +05:30 [INF] (AuthEndpoints) Issued JWT access token for test.admin
+2026-12-04 09:14:53.926 +05:30 [INF] (Microsoft.AspNetCore.Http.Result.OkObjectResult) Setting HTTP status code 200.
+2026-12-04 09:14:53.926 +05:30 [INF] (Microsoft.AspNetCore.Http.Result.OkObjectResult) Writing value of type 'TokenResponse' as Json.
+2026-12-04 09:14:53.927 +05:30 [INF] (Microsoft.AspNetCore.Routing.EndpointMiddleware) Executed endpoint 'HTTP: POST /api/auth/token => IssueToken'
+2026-12-04 09:14:53.927 +05:30 [INF] (Serilog.AspNetCore.RequestLoggingMiddleware) HTTP POST /api/auth/token responded 200 in 2.8422 ms
+2026-12-04 09:14:53.928 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request finished HTTP/1.1 POST http://localhost/api/auth/token - 200 null application/json; charset=utf-8 3.3417ms
+2026-12-04 09:14:53.930 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request starting HTTP/1.1 POST http://localhost/api/users - application/json; charset=utf-8 257
+2026-12-04 09:14:53.930 +05:30 [INF] (Microsoft.AspNetCore.Routing.EndpointMiddleware) Executing endpoint 'HTTP: POST /api/users/ => CreateUser'
+2026-12-04 09:14:53.931 +05:30 [INF] (Microsoft.AspNetCore.Http.Result.CreatedResult) Setting HTTP status code 201.
+2026-12-04 09:14:53.931 +05:30 [INF] (Microsoft.AspNetCore.Http.Result.CreatedResult) Writing value of type 'UserResponse' as Json.
+2026-12-04 09:14:53.932 +05:30 [INF] (Microsoft.AspNetCore.Routing.EndpointMiddleware) Executed endpoint 'HTTP: POST /api/users/ => CreateUser'
+2026-12-04 09:14:53.932 +05:30 [INF] (Serilog.AspNetCore.RequestLoggingMiddleware) HTTP POST /api/users responded 201 in 1.8304 ms
+2026-12-04 09:14:53.932 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request finished HTTP/1.1 POST http://localhost/api/users - 201 null application/json; charset=utf-8 2.2589ms
+2026-12-04 09:14:53.939 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request starting HTTP/1.1 POST http://localhost/api/users - application/json; charset=utf-8 239
+2026-12-04 09:14:53.940 +05:30 [INF] (Microsoft.AspNetCore.Routing.EndpointMiddleware) Executing endpoint 'HTTP: POST /api/users/ => CreateUser'
+2026-12-04 09:14:53.941 +05:30 [INF] (Microsoft.AspNetCore.Http.Result.CreatedResult) Setting HTTP status code 201.
+2026-12-04 09:14:53.942 +05:30 [INF] (Microsoft.AspNetCore.Http.Result.CreatedResult) Writing value of type 'UserResponse' as Json.
+2026-12-04 09:14:53.942 +05:30 [INF] (Microsoft.AspNetCore.Routing.EndpointMiddleware) Executed endpoint 'HTTP: POST /api/users/ => CreateUser'
+2026-12-04 09:14:53.942 +05:30 [INF] (Serilog.AspNetCore.RequestLoggingMiddleware) HTTP POST /api/users responded 201 in 2.4109 ms
+2026-12-04 09:14:53.942 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request finished HTTP/1.1 POST http://localhost/api/users - 201 null application/json; charset=utf-8 2.9503ms
+2026-12-04 09:14:53.944 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request starting HTTP/1.1 GET http://localhost/api/users - null null
+2026-12-04 09:14:53.945 +05:30 [INF] (Microsoft.AspNetCore.Routing.EndpointMiddleware) Executing endpoint 'HTTP: GET /api/users/ => GetAllUsers'
+2026-12-04 09:14:53.948 +05:30 [INF] (UserEndpoints) Retrieved 2 users
+2026-12-04 09:14:53.949 +05:30 [INF] (Microsoft.AspNetCore.Http.Result.OkObjectResult) Setting HTTP status code 200.
+2026-12-04 09:14:53.949 +05:30 [INF] (Microsoft.AspNetCore.Http.Result.OkObjectResult) Writing value of type 'List`1' as Json.
+2026-12-04 09:14:53.953 +05:30 [INF] (Microsoft.AspNetCore.Routing.EndpointMiddleware) Executed endpoint 'HTTP: GET /api/users/ => GetAllUsers'
+2026-12-04 09:14:53.953 +05:30 [INF] (Serilog.AspNetCore.RequestLoggingMiddleware) HTTP GET /api/users responded 200 in 8.6719 ms
+2026-12-04 09:14:53.953 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request finished HTTP/1.1 GET http://localhost/api/users - 200 null application/json; charset=utf-8 9.1695ms
+2026-12-04 09:14:53.957 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request starting HTTP/1.1 GET http://localhost/api/users/active - null null
+2026-12-04 09:14:53.958 +05:30 [INF] (Microsoft.AspNetCore.Routing.EndpointMiddleware) Executing endpoint 'HTTP: GET /api/users/active => GetActiveUsers'
+2026-12-04 09:14:53.960 +05:30 [INF] (UserEndpoints) Retrieved 1 active users
+2026-12-04 09:14:53.961 +05:30 [INF] (Microsoft.AspNetCore.Http.Result.OkObjectResult) Setting HTTP status code 200.
+2026-12-04 09:14:53.961 +05:30 [INF] (Microsoft.AspNetCore.Http.Result.OkObjectResult) Writing value of type 'List`1' as Json.
+2026-12-04 09:14:53.961 +05:30 [INF] (Microsoft.AspNetCore.Routing.EndpointMiddleware) Executed endpoint 'HTTP: GET /api/users/active => GetActiveUsers'
+2026-12-04 09:14:53.961 +05:30 [INF] (Serilog.AspNetCore.RequestLoggingMiddleware) HTTP GET /api/users/active responded 200 in 4.1339 ms
+2026-12-04 09:14:53.961 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request finished HTTP/1.1 GET http://localhost/api/users/active - 200 null application/json; charset=utf-8 4.8796ms
+2026-12-04 09:14:53.963 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request starting HTTP/1.1 GET http://localhost/api/users/1 - null null
+2026-12-04 09:14:53.964 +05:30 [INF] (Microsoft.AspNetCore.Routing.EndpointMiddleware) Executing endpoint 'HTTP: GET /api/users/{id:int} => GetUserById'
+2026-12-04 09:14:53.966 +05:30 [INF] (Microsoft.AspNetCore.Http.Result.OkObjectResult) Setting HTTP status code 200.
+2026-12-04 09:14:53.966 +05:30 [INF] (Microsoft.AspNetCore.Http.Result.OkObjectResult) Writing value of type 'UserResponse' as Json.
+2026-12-04 09:14:53.966 +05:30 [INF] (Microsoft.AspNetCore.Routing.EndpointMiddleware) Executed endpoint 'HTTP: GET /api/users/{id:int} => GetUserById'
+2026-12-04 09:14:53.967 +05:30 [INF] (Serilog.AspNetCore.RequestLoggingMiddleware) HTTP GET /api/users/1 responded 200 in 3.4372 ms
+2026-12-04 09:14:53.967 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request finished HTTP/1.1 GET http://localhost/api/users/1 - 200 null application/json; charset=utf-8 3.8592ms
+2026-12-04 09:14:53.974 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request starting HTTP/1.1 PUT http://localhost/api/users/1 - application/json; charset=utf-8 276
+2026-12-04 09:14:53.975 +05:30 [INF] (Microsoft.AspNetCore.Routing.EndpointMiddleware) Executing endpoint 'HTTP: PUT /api/users/{id:int} => UpdateUser'
+2026-12-04 09:14:53.977 +05:30 [INF] (Microsoft.AspNetCore.Http.Result.OkObjectResult) Setting HTTP status code 200.
+2026-12-04 09:14:53.977 +05:30 [INF] (Microsoft.AspNetCore.Http.Result.OkObjectResult) Writing value of type 'UserResponse' as Json.
+2026-12-04 09:14:53.978 +05:30 [INF] (Microsoft.AspNetCore.Routing.EndpointMiddleware) Executed endpoint 'HTTP: PUT /api/users/{id:int} => UpdateUser'
+2026-12-04 09:14:53.978 +05:30 [INF] (Serilog.AspNetCore.RequestLoggingMiddleware) HTTP PUT /api/users/1 responded 200 in 3.5573 ms
+2026-12-04 09:14:53.978 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request finished HTTP/1.1 PUT http://localhost/api/users/1 - 200 null application/json; charset=utf-8 3.9808ms
+2026-12-04 09:14:53.979 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request starting HTTP/1.1 DELETE http://localhost/api/users/1 - null null
+2026-12-04 09:14:53.979 +05:30 [INF] (Microsoft.AspNetCore.Routing.EndpointMiddleware) Executing endpoint 'HTTP: DELETE /api/users/{id:int} => DeleteUser'
+2026-12-04 09:14:53.982 +05:30 [INF] (Microsoft.AspNetCore.Http.Result.NoContentResult) Setting HTTP status code 204.
+2026-12-04 09:14:53.983 +05:30 [INF] (Microsoft.AspNetCore.Routing.EndpointMiddleware) Executed endpoint 'HTTP: DELETE /api/users/{id:int} => DeleteUser'
+2026-12-04 09:14:53.983 +05:30 [INF] (Serilog.AspNetCore.RequestLoggingMiddleware) HTTP DELETE /api/users/1 responded 204 in 3.7561 ms
+2026-12-04 09:14:53.983 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request finished HTTP/1.1 DELETE http://localhost/api/users/1 - 204 null null 4.1524ms
+2026-12-04 09:14:53.983 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request starting HTTP/1.1 GET http://localhost/api/users/1 - null null
+2026-12-04 09:14:53.984 +05:30 [INF] (Microsoft.AspNetCore.Routing.EndpointMiddleware) Executing endpoint 'HTTP: GET /api/users/{id:int} => GetUserById'
+2026-12-04 09:14:53.984 +05:30 [INF] (UserEndpoints) User 1 not found
+2026-12-04 09:14:53.985 +05:30 [INF] (Microsoft.AspNetCore.Http.Result.NotFoundObjectResult) Setting HTTP status code 404.
+2026-12-04 09:14:53.985 +05:30 [INF] (Microsoft.AspNetCore.Http.Result.NotFoundObjectResult) Writing value of type 'ProblemDetails' as Json.
+2026-12-04 09:14:53.985 +05:30 [INF] (Microsoft.AspNetCore.Routing.EndpointMiddleware) Executed endpoint 'HTTP: GET /api/users/{id:int} => GetUserById'
+2026-12-04 09:14:53.985 +05:30 [INF] (Serilog.AspNetCore.RequestLoggingMiddleware) HTTP GET /api/users/1 responded 404 in 1.8455 ms
+2026-12-04 09:14:53.985 +05:30 [INF] (Microsoft.AspNetCore.Hosting.Diagnostics) Request finished HTTP/1.1 GET http://localhost/api/users/1 - 404 null application/json; charset=utf-8 2.1402ms
+2026-12-04 09:14:53.991 +05:30 [DBG] (Microsoft.Extensions.Hosting.Internal.Host) Hosting stopping
+2026-12-04 09:14:53.992 +05:30 [INF] (Microsoft.Hosting.Lifetime) Application is shutting down...
+2026-12-04 09:14:53.993 +05:30 [DBG] (Microsoft.Extensions.Hosting.Internal.Host) Hosting stopping
+2026-12-04 09:14:53.993 +05:30 [DBG] (Microsoft.Extensions.Hosting.Internal.Host) Hosting stopped
+2026-12-04 09:14:53.993 +05:30 [DBG] (Microsoft.Extensions.Hosting.Internal.Host) Hosting stopped

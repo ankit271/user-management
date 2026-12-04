@@ -32,16 +32,31 @@ Update `ConnectionStrings:DefaultConnection` in [`appsettings.json`](appsettings
 
 - **Minimum One Role Rule**: At least one of `is_business_owner`, `is_business_approver`, `is_admin`, or `is_guest_user` must be `true` (enforced via FluentValidation and a SQL `CHECK` constraint).
 
+## Authentication (JWT)
+
+All `/api/users` endpoints require a valid JWT bearer token (`Authorization: Bearer <token>`).
+
+1. Configure `Jwt:SecretKey` (at least 32 bytes), `Jwt:Issuer`, `Jwt:Audience`, and `Auth:Users` via environment variables, user secrets, or [`appsettings.Development.json`](appsettings.Development.json) for local development.
+2. Request a token from `POST /api/auth/token`:
+
+```json
+{
+  "user_name": "admin",
+  "password": "DevAdmin@Password123!"
+}
+```
+
 ## API Endpoints
 
-| Method | Route | Description |
-|---|---|---|
-| `POST` | `/api/users` | Create a new user |
-| `PUT` | `/api/users/{id}` | Update an existing user by `User_Id` |
-| `DELETE` | `/api/users/{id}` | Delete a user by `User_Id` |
-| `GET` | `/api/users` | Get all users |
-| `GET` | `/api/users/{id}` | Get user details by `User_Id` |
-| `GET` | `/api/users/active` | Get all active users (`is_active = true`) |
+| Method | Route | Auth | Description |
+|---|---|---|---|
+| `POST` | `/api/auth/token` | Anonymous | Exchange credentials for a JWT access token |
+| `POST` | `/api/users` | Bearer JWT | Create a new user |
+| `PUT` | `/api/users/{id}` | Bearer JWT | Update an existing user by `User_Id` |
+| `DELETE` | `/api/users/{id}` | Bearer JWT | Delete a user by `User_Id` |
+| `GET` | `/api/users` | Bearer JWT | Get all users |
+| `GET` | `/api/users/{id}` | Bearer JWT | Get user details by `User_Id` |
+| `GET` | `/api/users/active` | Bearer JWT | Get all active users (`is_active = true`) |
 
 In Development mode, OpenAPI JSON is exposed at `/openapi/v1.json` and the interactive Scalar API UI is available at `/scalar/v1`.
 

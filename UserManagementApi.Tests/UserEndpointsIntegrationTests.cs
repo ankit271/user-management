@@ -1,9 +1,11 @@
 using System.Collections.Concurrent;
 using System.Net;
+using System.Net.Http.Headers;
 using System.Net.Http.Json;
 using System.Text.Json;
 using Microsoft.AspNetCore.Hosting;
 using Microsoft.AspNetCore.Mvc.Testing;
+using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.DependencyInjection.Extensions;
 using UserManagementApi.DTOs;
@@ -25,9 +27,25 @@ public sealed class UserEndpointsIntegrationTests : IClassFixture<UserApiFactory
         _client = factory.CreateClient();
     }
 
+    private async Task AuthorizeClientAsync(HttpClient client)
+    {
+        var tokenResponse = await client.PostAsJsonAsync("/api/auth/token", new LoginRequest
+        {
+            UserName = UserApiFactory.TestUserName,
+            Password = UserApiFactory.TestPassword
+        });
+        tokenResponse.EnsureSuccessStatusCode();
+
+        var token = await tokenResponse.Content.ReadFromJsonAsync<TokenResponse>();
+        Assert.NotNull(token);
+        client.DefaultRequestHeaders.Authorization = new AuthenticationHeaderValue("Bearer", token.AccessToken);
+    }
+
     [Fact]
     public async Task FullUserLifecycle_CreateGetAllActiveUpdateDelete_WorksEndToEnd()
     {
+        await AuthorizeClientAsync(_client);
+
         // 1. Create active user
         var createActive = new CreateUserRequest
         {
@@ -120,6 +138,8 @@ public sealed class UserEndpointsIntegrationTests : IClassFixture<UserApiFactory
     [Fact]
     public async Task CreateUser_WithoutRoleOrMandatoryFields_ReturnsValidationProblem()
     {
+        await AuthorizeClientAsync(_client);
+
         var invalid = new CreateUserRequest
         {
             UserName = "valid_user",
@@ -136,6 +156,8 @@ public sealed class UserEndpointsIntegrationTests : IClassFixture<UserApiFactory
     [Fact]
     public async Task CreateAndUpdateUser_WithDuplicateUserNameOrEmail_ReturnsConflict()
     {
+        await AuthorizeClientAsync(_client);
+
         var first = new CreateUserRequest
         {
             UserName = "unique.user",
@@ -178,10 +200,78 @@ public sealed class UserEndpointsIntegrationTests : IClassFixture<UserApiFactory
         var dupEmailResponse = await _client.PutAsJsonAsync($"/api/users/{secondCreated.UserId}", dupEmailUpdate);
         Assert.Equal(HttpStatusCode.Conflict, dupEmailResponse.StatusCode);
     }
+
+    [Fact]
+    public async Task UserEndpoints_WithoutToken_ReturnUnauthorized()
+    {
+        var unauthenticatedClient = _factory.CreateClient();
+
+        Assert.Equal(HttpStatusCode.Unauthorized, (await unauthenticatedClient.GetAsync("/api/users")).StatusCode);
+        Assert.Equal(HttpStatusCode.Unauthorized, (await unauthenticatedClient.GetAsync("/api/users/active")).StatusCode);
+        Assert.Equal(HttpStatusCode.Unauthorized, (await unauthenticatedClient.GetAsync("/api/users/1")).StatusCode);
+        Assert.Equal(HttpStatusCode.Unauthorized, (await unauthenticatedClient.PostAsJsonAsync("/api/users", new CreateUserRequest())).StatusCode);
+        Assert.Equal(HttpStatusCode.Unauthorized, (await unauthenticatedClient.PutAsJsonAsync("/api/users/1", new UpdateUserRequest())).StatusCode);
+        Assert.Equal(HttpStatusCode.Unauthorized, (await unauthenticatedClient.DeleteAsync("/api/users/1")).StatusCode);
+    }
+
+    [Fact]
+    public async Task UserEndpoints_WithInvalidToken_ReturnUnauthorized()
+    {
+        _client.DefaultRequestHeaders.Authorization = new AuthenticationHeaderValue("Bearer", "not-a-valid-jwt");
+
+        var response = await _client.GetAsync("/api/users");
+
+        Assert.Equal(HttpStatusCode.Unauthorized, response.StatusCode);
+    }
+
+    [Fact]
+    public async Task IssueToken_WithValidCredentials_ReturnsBearerToken()
+    {
+        var response = await _client.PostAsJsonAsync("/api/auth/token", new LoginRequest
+        {
+            UserName = UserApiFactory.TestUserName,
+            Password = UserApiFactory.TestPassword
+        });
+
+        Assert.Equal(HttpStatusCode.OK, response.StatusCode);
+        var token = await response.Content.ReadFromJsonAsync<TokenResponse>();
+        Assert.NotNull(token);
+        Assert.False(string.IsNullOrWhiteSpace(token.AccessToken));
+        Assert.Equal("Bearer", token.TokenType);
+        Assert.Equal(3600, token.ExpiresIn);
+    }
+
+    [Fact]
+    public async Task IssueToken_WithInvalidCredentials_ReturnsUnauthorized()
+    {
+        var response = await _client.PostAsJsonAsync("/api/auth/token", new LoginRequest
+        {
+            UserName = UserApiFactory.TestUserName,
+            Password = "wrong-password"
+        });
+
+        Assert.Equal(HttpStatusCode.Unauthorized, response.StatusCode);
+    }
+
+    [Fact]
+    public async Task IssueToken_WithMissingFields_ReturnsBadRequest()
+    {
+        var response = await _client.PostAsJsonAsync("/api/auth/token", new LoginRequest
+        {
+            UserName = "",
+            Password = ""
+        });
+
+        Assert.Equal(HttpStatusCode.BadRequest, response.StatusCode);
+    }
 }
 
 public sealed class UserApiFactory : WebApplicationFactory<Program>
 {
+    public const string TestUserName = "test.admin";
+    public const string TestPassword = "TestAdmin@Password123!";
+    private const string TestSigningKey = "integration-test-jwt-signing-key-32-bytes!";
+
     private readonly InMemoryUserRepository _repository = new();
 
     public void ResetStore() => _repository.Clear();
@@ -189,6 +279,20 @@ public sealed class UserApiFactory : WebApplicationFactory<Program>
     protected override void ConfigureWebHost(IWebHostBuilder builder)
     {
         builder.UseEnvironment("Development");
+        builder.ConfigureAppConfiguration((_, config) =>
+        {
+            config.AddInMemoryCollection(new Dictionary<string, string?>
+            {
+                ["Jwt:Issuer"] = "UserManagementApi.Tests",
+                ["Jwt:Audience"] = "UserManagementApi.Tests.Clients",
+                ["Jwt:SecretKey"] = TestSigningKey,
+                ["Jwt:ExpirationMinutes"] = "60",
+                ["Auth:Users:0:UserName"] = TestUserName,
+                ["Auth:Users:0:Password"] = TestPassword,
+                ["Auth:Users:0:EmailId"] = "test.admin@example.com",
+                ["Auth:Users:0:Roles:0"] = "Admin"
+            });
+        });
         builder.ConfigureServices(services =>
         {
             services.RemoveAll<IUserRepository>();

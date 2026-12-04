@@ -8,6 +8,7 @@ public sealed class UserValidatorsTests
 {
     private readonly CreateUserRequestValidator _createValidator = new();
     private readonly UpdateUserRequestValidator _updateValidator = new();
+    private readonly LoginRequestValidator _loginValidator = new();
 
     [Fact]
     public async Task CreateValidator_ValidRequest_ShouldPass()
@@ -111,5 +112,31 @@ public sealed class UserValidatorsTests
         Assert.False(result.IsValid);
         Assert.Contains(result.Errors, e => e.PropertyName == nameof(UpdateUserRequest.UpdatedBy));
         Assert.Contains(result.Errors, e => e.PropertyName == "role");
+    }
+
+    [Fact]
+    public async Task LoginValidator_ValidRequest_ShouldPass()
+    {
+        var result = await _loginValidator.ValidateAsync(new LoginRequest
+        {
+            UserName = "admin",
+            Password = "secret"
+        });
+
+        Assert.True(result.IsValid);
+    }
+
+    [Fact]
+    public async Task LoginValidator_MissingCredentials_ShouldFail()
+    {
+        var result = await _loginValidator.ValidateAsync(new LoginRequest
+        {
+            UserName = "",
+            Password = ""
+        });
+
+        Assert.False(result.IsValid);
+        Assert.Contains(result.Errors, e => e.PropertyName == nameof(LoginRequest.UserName));
+        Assert.Contains(result.Errors, e => e.PropertyName == nameof(LoginRequest.Password));
     }
 }
